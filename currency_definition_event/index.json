@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-11-04",
+  "generated_at": "2026-11-29",
   "event_type": "[CURRENCY DEFINITION EVENT]",
-  "count": 20,
+  "count": 21,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260913010858_537",
@@ -25,7 +25,8 @@
     "Edgar_20261013002905_435",
     "Edgar_20261016204709_215",
     "Edgar_20261025001257_2605",
-    "Edgar_20261104112501_2905"
+    "Edgar_20261104112501_2905",
+    "Edgar_20261129130803_4043"
   ],
   "events": {
     "Edgar_20260913010858_537": {
@@ -147,9 +148,15 @@
       "event_type": "[CURRENCY DEFINITION EVENT]",
       "submitted_at": "2026-11-04",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261129130803_4043": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/Edgar_20261129130803_4043.json",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-11-29",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 20,
+  "txid_count": 21,
   "txids": {
     "2a877a0fa3db3dee147313559fc09160b9ae6bc52051aa8af0e2f9947d32816f": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/2a877a0fa3db3dee147313559fc09160b9ae6bc52051aa8af0e2f9947d32816f.json",
@@ -262,6 +269,13 @@
       "telegram_message_id": "Edgar_20260913181535_015",
       "event_type": "[CURRENCY DEFINITION EVENT]",
       "submitted_at": "2026-09-13"
+    },
+    "d8a7cf9ce4e1fab89372d368469fbac453270e4e51dc30b69a51325ee11cbd63": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/d8a7cf9ce4e1fab89372d368469fbac453270e4e51dc30b69a51325ee11cbd63.json",
+      "request_transaction_id": "qJBJt+7biaXa/NcEMHXl7H/diuCq5FRIus4/z/m3r3pRiM/UQjaiB025hjCwRN9uybAlalMRrzR2sjT6Ijv9f9A7smBDyZkctuTp/nUrUVjjhGsoCZLIOEtHTJrp4nKaL4pDsE89v9BP5IFbTHH/mV5f+GQ2rlStn8eI6tAGIyHVL5qdJxCZnODFrP/s5zNaWaxHM9K9/Z7/ZHjNjipnv9jjwYHFJqWTYig6ZYHU0LtpWi/SAVV+W6J2iVMOZqgHyVMfHOezcpCoxDr+60qzsNcjsSfw12X9D9p7pveXj0zt9hQE+ij0yqW/OJTTYwki2eXMV0OAYEkTtKSpDB7d2w==",
+      "telegram_message_id": "Edgar_20261129130803_4043",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-11-29"
     },
     "e2dc4764af9e1ec8896fd8b6a0a6e48af04aeea9c96455400c582465d067fc6d": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/e2dc4764af9e1ec8896fd8b6a0a6e48af04aeea9c96455400c582465d067fc6d.json",
