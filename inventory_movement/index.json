@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-30",
   "event_type": "[INVENTORY MOVEMENT]",
-  "count": 698,
+  "count": 699,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "6788",
@@ -703,7 +703,8 @@
     "Edgar_20261126214834_3893",
     "Edgar_20261126215212_3895",
     "Edgar_20261126215219_3897",
-    "Edgar_20261127112724_3919"
+    "Edgar_20261127112724_3919",
+    "Edgar_20261130191117_4113"
   ],
   "events": {
     "6788": {
@@ -4893,9 +4894,15 @@
       "event_type": "[INVENTORY MOVEMENT]",
       "submitted_at": "2026-11-27",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261130191117_4113": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/Edgar_20261130191117_4113.json",
+      "event_type": "[INVENTORY MOVEMENT]",
+      "submitted_at": "2026-11-30",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 696,
+  "txid_count": 697,
   "txids": {
     "010ff6210790103b42bae7019ea936713a880dc8fc9fb5a36b9934489af0a8de": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/010ff6210790103b42bae7019ea936713a880dc8fc9fb5a36b9934489af0a8de.json",
@@ -8970,6 +8977,13 @@
       "telegram_message_id": "Edgar_20260107021331_002",
       "event_type": "[INVENTORY MOVEMENT]",
       "submitted_at": "2026-01-07"
+    },
+    "d72cc22edb6469390d1c26da5a877583789bc6cdfaa578cc16328804155bbc53": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/d72cc22edb6469390d1c26da5a877583789bc6cdfaa578cc16328804155bbc53.json",
+      "request_transaction_id": "nZYrJayeD+aBcizG7y6x9yFxkG2JUTv4tzBzjv3PChMqbGlHotFOW3ojK4aCLTEV/Gc9g7ffxNqqQ2gcnykOLZGyEObFhEd+Fi3WKFcvy3Hk5YoGcyYIEZNke4+l5ne5/I+SVnE/jYtl+Qauq4wC4igAd4QEhEQaux7KqMMoawxnRzCyV8bOlRNI7Cao8z8rj9r6ziebuqzURyNXAqol8lLqmAsNsHszTawIae4UJ09btxYcezsZQNu6OG/7dR4LTtiR8h1sKXXUkJthBj92pZMm4wGdFhPQNUaplDPBUBXVSpCEiUKEJNNQH5cBbE1EigR7ZOEWlrK6/e4lQi6aRA==",
+      "telegram_message_id": "Edgar_20261130191117_4113",
+      "event_type": "[INVENTORY MOVEMENT]",
+      "submitted_at": "2026-11-30"
     },
     "d7753d0647a417d448854db7b5418668121945cda912b3f0e62a4d50dbef6993": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/d7753d0647a417d448854db7b5418668121945cda912b3f0e62a4d50dbef6993.json",
