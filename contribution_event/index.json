@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "event_type": "[CONTRIBUTION EVENT]",
-  "count": 2734,
+  "count": 2735,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "6718",
@@ -2739,7 +2739,8 @@
     "Edgar_20261129182248_4055",
     "Edgar_20261129185354_4057",
     "Edgar_20261129195511_4059",
-    "Edgar_20261129220633_4061"
+    "Edgar_20261129220633_4061",
+    "Edgar_20261130042942_4071"
   ],
   "events": {
     "6718": {
@@ -19145,9 +19146,15 @@
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2026-11-29",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261130042942_4071": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261130042942_4071.json",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-11-30",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 2718,
+  "txid_count": 2719,
   "txids": {
     "001564e28b174e4e20a96f86c731be15eb5b8c669bb4e5e482ae42a056d48bcf": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/001564e28b174e4e20a96f86c731be15eb5b8c669bb4e5e482ae42a056d48bcf.json",
@@ -22936,6 +22943,13 @@
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2026-02-08"
     },
+    "35280975c0b818ba81f3314534f14aa9aff4a56cd116cd910eed6279ca8e7129": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/35280975c0b818ba81f3314534f14aa9aff4a56cd116cd910eed6279ca8e7129.json",
+      "request_transaction_id": "ejwA07YHRFGBJihJ9bIQpG6o0f7ob6om5F9y3lfSzf0SvwPzYbxKmwRq6cl+r467w+EPZjZ1wXpioyEjAQmHrjCEZuUwDljV4ITMhy5zbkDFET/nGMdpTenTrqoGRUwAQxFPIddxkeo6tCl/iU7dbeNejpW/1ePNfVa7JODnskA/z7Nw4eC3qqU7xpeXn5hRiyb3ryJZyYOnWezH4E11eI4daDTriUzJ2laFAEJHnsOIF/OhAhR7p4xUd+p02+8XKDXTGeHLpYVzqS9QW4AR+SmW/QrgUwD5tQTeJ6JnYNDgMda6OOs+NdszlHgIFGKs/6v8OEYwWHWhCJAv1mWs8Q== This submission was generated using https://github.com/TrueSightDAO/truesight_autopilot Verify submission here: https://dapp.truesight.me/verify_request.html [DUPLICATE — VOIDED] 2026-11-30: duplicate contribution, voided by governor. TDG set to 0 so this row is not counted. Kept row: Edgar_20261129220633_4062. Reason: duplicate of Edgar_20261129220633_4062; three rows exist for one 10-minute Victor Pineda conversation.",
+      "telegram_message_id": "Edgar_20261129185354_4057",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-11-29"
+    },
     "352e1bafb882e87ce9b1f1392a132d73a385cdb522a7dceae963572c221f2bac": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/352e1bafb882e87ce9b1f1392a132d73a385cdb522a7dceae963572c221f2bac.json",
       "request_transaction_id": "phCx2sXmy6r7OmWgf7ZN6DFMGIffPmLwpcejdQlbj++4PbhGmboFwPAx01IN7lN0Ib3ltgG/Lh8CoTJRHfcWI4VKNNF+10svknFaVqYtFhquHC0s0g2/25YxFmk9YoTYXUxx6ufNnZnoe9oO/knWk752RjKMgX1hqtiXO8fmdsF2+eAC9OV+xvLX1SJIgr3CgtW0BoaLM2pBdOLj1kcYZjnoZKEaedVmC/Hb9prKGyL8MCskyfcXZbrNmgMlMeiEzQjI+qAfeXoXppYlZJBe/uUTN5KMstzE26J11MAWlp1EwAvU397u7uJIEypeWNN4dLmT4Nqp8HI+11qzbDcdXQ==",
@@ -23096,6 +23110,13 @@
       "telegram_message_id": "Edgar_20261124114228_3833",
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2026-11-24"
+    },
+    "374857087d5d11cd6888ec69316ce097dacf1361ef8ea53091354cef66422acb": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/374857087d5d11cd6888ec69316ce097dacf1361ef8ea53091354cef66422acb.json",
+      "request_transaction_id": "FLv8yIE/1WqOSWWsakZzG8A7I+soAugYEW8YgzK+FL8+9pGY6y15sfsG3QuGW+U/t9CtuvQLWuNqfpQOCsgya449NBtZ+xINs+/z1ExPh7q1SG4L+8vUrZIcMyinh3l6krzFJqlKU6oE66tMlTg1xXdk3/+mKKcJ68EantwGTia9X9qxFdomIuiD+rO+7pFLn6CQqT6/ikdEe9gV45L2V2NqimxR+PRfDpDKnE2E5vAlcyi3qu+IqaqW1F4ybe4G/Y2xdNyHotsBHEsvHy2s7Yb8q6cmDkvHvOP5gtvqjmsqI+rrHj30dGbssSogz7Zj5W50noGwAiWhsyw55o6Gfg==",
+      "telegram_message_id": "Edgar_20261130042942_4071",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-11-30"
     },
     "3751f5c9d110cc15eee6a78ac2c45ad80b1ee5d949e796de3fff75c12a31b5fa": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/3751f5c9d110cc15eee6a78ac2c45ad80b1ee5d949e796de3fff75c12a31b5fa.json",
@@ -30062,13 +30083,6 @@
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2026-05-20"
     },
-    "94f104b4aa6483d6e2ff8b1b738fa9f77ad76b8dfc86727559d7cfc4976223de": {
-      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/94f104b4aa6483d6e2ff8b1b738fa9f77ad76b8dfc86727559d7cfc4976223de.json",
-      "request_transaction_id": "HX8I+50pSViNA36tdjdoaJKGU8U2CTemdtlgPOnzvNsD4mnDoiWQjayhawkfiFkzkogrKfL0n/A7BB5rQToHoBihr+f+usThsz0gXWOewpnFkbJIiXXfwazSRSNE3r4yMXq8ORuUaHz4I7thfn7cRGykxK7oQuMZBvBFlio2Q5niRKdXRCG9kEQGhJPgdlQ3gX8KQEcEEC+ydoSuE7jLCu2kyOSWOHpav21WC8925O5qhJllfgWSynCmJ59Dn7hHpDGAHPp58Q5nVBSfVPRoGvTAsLv7dkymRQQ72qfdZnvUqnVjLqa3f1DvajJbRmYpr9o3JUEErukxkFNSjhx8Iw== This submission was generated using https://github.com/TrueSightDAO/truesight_autopilot Verify submission here: https://dapp.truesight.me/verify_request.html",
-      "telegram_message_id": "Edgar_20261129195511_4059",
-      "event_type": "[CONTRIBUTION EVENT]",
-      "submitted_at": "2026-11-29"
-    },
     "95015214701651714814b9e98a95de17b7e784887db0306499d875c9a731c41e": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/95015214701651714814b9e98a95de17b7e784887db0306499d875c9a731c41e.json",
       "request_transaction_id": "Bs1KJt3NM28hrBh8Z3knpp2fpKitVHL+SF9nH2EX90tTmIaRP6JDPTNt/1I7KD3OhFexKphbA6174KT/yIc+jf+wHqxK+MmFesuSHgOdY+C1M47IhzWbmr9tfI/NU93PMFp3qvjxrXs4hokgaQ4sH98L7kcYyS3KLCb1yp2zsU3+b3VMckA7P4ExoRPJE0aYSMaUmVn994d2cyR6xscf4HEkPAMT3ty51tinvuNNpvGFrJMxk+bMbfSIFezxEWQlQCOHx8q7MSs5F+8evBPV1l9HQcDwVhepS/Erl2wIJHcKiCmV75P7ufNBGQLLbU6WHLdKJ7PGJRnnLKK2VyTVcg==",
@@ -31412,13 +31426,6 @@
       "telegram_message_id": "Edgar_20251008163435_120",
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2025-10-08"
-    },
-    "a74622b5918591d58259b1894f52f4c748d4625465473f831de3eec49a899def": {
-      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/a74622b5918591d58259b1894f52f4c748d4625465473f831de3eec49a899def.json",
-      "request_transaction_id": "ejwA07YHRFGBJihJ9bIQpG6o0f7ob6om5F9y3lfSzf0SvwPzYbxKmwRq6cl+r467w+EPZjZ1wXpioyEjAQmHrjCEZuUwDljV4ITMhy5zbkDFET/nGMdpTenTrqoGRUwAQxFPIddxkeo6tCl/iU7dbeNejpW/1ePNfVa7JODnskA/z7Nw4eC3qqU7xpeXn5hRiyb3ryJZyYOnWezH4E11eI4daDTriUzJ2laFAEJHnsOIF/OhAhR7p4xUd+p02+8XKDXTGeHLpYVzqS9QW4AR+SmW/QrgUwD5tQTeJ6JnYNDgMda6OOs+NdszlHgIFGKs/6v8OEYwWHWhCJAv1mWs8Q== This submission was generated using https://github.com/TrueSightDAO/truesight_autopilot Verify submission here: https://dapp.truesight.me/verify_request.html",
-      "telegram_message_id": "Edgar_20261129185354_4057",
-      "event_type": "[CONTRIBUTION EVENT]",
-      "submitted_at": "2026-11-29"
     },
     "a757011a80f7c837e37ab2ec547781725d54bfa47f0d69f84d623fa90cadc15f": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/a757011a80f7c837e37ab2ec547781725d54bfa47f0d69f84d623fa90cadc15f.json",
@@ -33449,6 +33456,13 @@
       "telegram_message_id": "Edgar_20261002142853_033",
       "event_type": "[CONTRIBUTION EVENT]",
       "submitted_at": "2026-10-02"
+    },
+    "c2d84e4a5f51eb600a48efa8c1f73b0c7cf3626b3fc2aaca8625c31408a3e35f": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/c2d84e4a5f51eb600a48efa8c1f73b0c7cf3626b3fc2aaca8625c31408a3e35f.json",
+      "request_transaction_id": "HX8I+50pSViNA36tdjdoaJKGU8U2CTemdtlgPOnzvNsD4mnDoiWQjayhawkfiFkzkogrKfL0n/A7BB5rQToHoBihr+f+usThsz0gXWOewpnFkbJIiXXfwazSRSNE3r4yMXq8ORuUaHz4I7thfn7cRGykxK7oQuMZBvBFlio2Q5niRKdXRCG9kEQGhJPgdlQ3gX8KQEcEEC+ydoSuE7jLCu2kyOSWOHpav21WC8925O5qhJllfgWSynCmJ59Dn7hHpDGAHPp58Q5nVBSfVPRoGvTAsLv7dkymRQQ72qfdZnvUqnVjLqa3f1DvajJbRmYpr9o3JUEErukxkFNSjhx8Iw== This submission was generated using https://github.com/TrueSightDAO/truesight_autopilot Verify submission here: https://dapp.truesight.me/verify_request.html [DUPLICATE — VOIDED] 2026-11-30: duplicate contribution, voided by governor. TDG set to 0 so this row is not counted. Kept row: Edgar_20261129220633_4062. Reason: duplicate of Edgar_20261129220633_4062; three rows exist for one 10-minute Victor Pineda conversation.",
+      "telegram_message_id": "Edgar_20261129195511_4059",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-11-29"
     },
     "c2e09ca6b4581fd8b72792aa1441bc7a383a955a2059e9a3341e4a2d6a66bb97": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/c2e09ca6b4581fd8b72792aa1441bc7a383a955a2059e9a3341e4a2d6a66bb97.json",
