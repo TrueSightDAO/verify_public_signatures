@@ -2,14 +2,14 @@
   "status": "success",
   "schema_version": 1,
   "generated_at": "2026-12-02",
-  "total_count": 6886,
+  "total_count": 6895,
   "test_events_count": 138,
   "excluded_pii_count": 1984,
   "other_signed_count": 11,
-  "total_txid_count": 5711,
-  "txid_mirror_count": 5711,
-  "txid_dup_groups": 245,
-  "txid_extra_files_collapsed": 1164,
+  "total_txid_count": 5717,
+  "txid_mirror_count": 5717,
+  "txid_dup_groups": 247,
+  "txid_extra_files_collapsed": 1167,
   "txid_mirror_collisions": 0,
   "event_types": {
     "asset_receipt_event": {
@@ -49,7 +49,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition/index.json"
     },
     "currency_definition_event": {
-      "count": 21,
+      "count": 24,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/index.json"
     },
     "dao_inventory_expense_event": {
@@ -133,7 +133,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/index.json"
     },
     "repackaging_batch_event": {
-      "count": 5,
+      "count": 11,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/index.json"
     },
     "repackaging_settlement_event": {
