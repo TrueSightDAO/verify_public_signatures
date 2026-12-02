@@ -3,7 +3,7 @@
   "schema_version": 1,
   "generated_at": "2026-12-02",
   "event_type": "[REPACKAGING BATCH EVENT]",
-  "count": 11,
+  "count": 13,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260419044111_010",
@@ -16,7 +16,9 @@
     "Edgar_20261202165139_4189",
     "Edgar_20261202165141_4191",
     "Edgar_20261202165504_4195",
-    "Edgar_20261202165511_4197"
+    "Edgar_20261202165511_4197",
+    "Edgar_20261202181339_4201",
+    "Edgar_20261202181342_4203"
   ],
   "events": {
     "Edgar_20260419044111_010": {
@@ -84,9 +86,21 @@
       "event_type": "[REPACKAGING BATCH EVENT]",
       "submitted_at": "2026-12-02",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261202181339_4201": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/Edgar_20261202181339_4201.json",
+      "event_type": "[REPACKAGING BATCH EVENT]",
+      "submitted_at": "2026-12-02",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261202181342_4203": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/Edgar_20261202181342_4203.json",
+      "event_type": "[REPACKAGING BATCH EVENT]",
+      "submitted_at": "2026-12-02",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 8,
+  "txid_count": 9,
   "txids": {
     "0aa801ebebba6cb4e8860dc1b1684cdfc54da7bb12379bf223c90b5850cb439a": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/0aa801ebebba6cb4e8860dc1b1684cdfc54da7bb12379bf223c90b5850cb439a.json",
@@ -129,6 +143,13 @@
       "telegram_message_id": "Edgar_20260620225943_004",
       "event_type": "[REPACKAGING BATCH EVENT]",
       "submitted_at": "2026-06-20"
+    },
+    "cde8498c5f1bc02ea90c93d177d9f78e10b030d75ba7e0dc96a369f58a5ccba0": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/cde8498c5f1bc02ea90c93d177d9f78e10b030d75ba7e0dc96a369f58a5ccba0.json",
+      "request_transaction_id": "EN8UelX4TE9SsTl3fi9NYuJMhTcW1mTDgvJfOMsoh0hXD1OPhIHtYc2Pzdt1yKvANYO34KDQJPmRWzr10lrLNH28CL30O6eAAoD4/C3FNUYfK8OiK3BJXXmzXTS+xkHWL6WLvlRSV0aN+ySOiBTmfihS6UNpw2To+K/CWgXacj6Z6VHy1jp/mbNjtdX+igB62V/3M+064T/en7EJXi6P+v8dND6n1pXkElIOCSwW5kYcBO5EsuFkJKPFXjdtwvzjbPNjJTFlb+3kD74fQ9HyMbXYBvXTri7ytWSWeAWnMYY77ARV1u+DuEl+AG6VsshnIjSVpyhkSb1jMufxwyV9lw==",
+      "telegram_message_id": "Edgar_20261202181339_4201",
+      "event_type": "[REPACKAGING BATCH EVENT]",
+      "submitted_at": "2026-12-02"
     },
     "d4d28735c644447bbdd1c1f8188c2934ddb04dfa3c602763d46895cca10bd4e0": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/repackaging_batch_event/d4d28735c644447bbdd1c1f8188c2934ddb04dfa3c602763d46895cca10bd4e0.json",
