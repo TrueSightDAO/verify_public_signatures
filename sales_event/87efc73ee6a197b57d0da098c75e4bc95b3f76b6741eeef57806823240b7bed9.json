@@ -1,0 +1,15 @@
+{
+  "event_type": "[SALES EVENT]",
+  "telegram_message_id": "Edgar_20261204225451_4247",
+  "telegram_update_id": "Edgar_20261204225451_4248",
+  "submitted_at": "2026-12-04",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB",
+  "signature": "gPYlfQAkaDvmBTDAsFHHU9pMWxUARONr9DigFgVpDUIoNus21+8jrb4Jpj6sXZnZgtgbKUQC35MIBvyj14GgImtlz8hmkVvrW4/WBUOLECeDAempNbOoUvUcyVXnl/AtvuQ09lL39eaq597OftN0sKdn3nZEtJeyWU6wTyjo4xjvYwmrIzrgXi5H/Uj9JY6uSi/n6H1N08+h/q/BhE2VvIQy48uEbYFEHI9PC279209uYavUoQmdkPLY1vWrAbC49vIZ2FaCNqrSVAf2ulQoJdxzQeyPqvQ3naePQ2p5FQlpaNI3JfI1PMWVEWTtgLr34LrXo4jtKNVfueGSsZTnbw==",
+  "signed_payload": "[SALES EVENT]\n- Item: 2024_20261027_32\n- Sales price: 20.00\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Submission Source: dao_protocol / autopilot / batch cash sale 2026-12-04 (buyer: Angela Eisenberg-Hammit, 6-item order USD 120 cash)\n--------",
+  "signed_text": "[SALES EVENT]\n- Item: 2024_20261027_32\n- Sales price: 20.00\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Submission Source: dao_protocol / autopilot / batch cash sale 2026-12-04 (buyer: Angela Eisenberg-Hammit, 6-item order USD 120 cash)\n--------\n\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB\n\nRequest Transaction ID: gPYlfQAkaDvmBTDAsFHHU9pMWxUARONr9DigFgVpDUIoNus21+8jrb4Jpj6sXZnZgtgbKUQC35MIBvyj14GgImtlz8hmkVvrW4/WBUOLECeDAempNbOoUvUcyVXnl/AtvuQ09lL39eaq597OftN0sKdn3nZEtJeyWU6wTyjo4xjvYwmrIzrgXi5H/Uj9JY6uSi/n6H1N08+h/q/BhE2VvIQy48uEbYFEHI9PC279209uYavUoQmdkPLY1vWrAbC49vIZ2FaCNqrSVAf2ulQoJdxzQeyPqvQ3naePQ2p5FQlpaNI3JfI1PMWVEWTtgLr34LrXo4jtKNVfueGSsZTnbw==\n\nThis submission was generated using https://github.com/TrueSightDAO/truesight_autopilot\n\nVerify submission here: https://dapp.truesight.me/verify_request.html",
+  "source_tab": "Telegram Chat Logs",
+  "verifiable": true,
+  "linked_tree_id": "",
+  "request_transaction_id": "gPYlfQAkaDvmBTDAsFHHU9pMWxUARONr9DigFgVpDUIoNus21+8jrb4Jpj6sXZnZgtgbKUQC35MIBvyj14GgImtlz8hmkVvrW4/WBUOLECeDAempNbOoUvUcyVXnl/AtvuQ09lL39eaq597OftN0sKdn3nZEtJeyWU6wTyjo4xjvYwmrIzrgXi5H/Uj9JY6uSi/n6H1N08+h/q/BhE2VvIQy48uEbYFEHI9PC279209uYavUoQmdkPLY1vWrAbC49vIZ2FaCNqrSVAf2ulQoJdxzQeyPqvQ3naePQ2p5FQlpaNI3JfI1PMWVEWTtgLr34LrXo4jtKNVfueGSsZTnbw=="
+}
