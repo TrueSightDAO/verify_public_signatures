@@ -3,14 +3,15 @@
   "schema_version": 1,
   "generated_at": "2026-12-05",
   "event_type": "[CAPITAL INJECTION EVENT]",
-  "count": 5,
+  "count": 6,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20251003023237_024",
     "Edgar_20251003023713_026",
     "Edgar_20251003024329_028",
     "Edgar_20260602225127_280",
-    "Edgar_20261205003433_4255"
+    "Edgar_20261205003433_4255",
+    "Edgar_20261205014004_001"
   ],
   "events": {
     "Edgar_20251003023237_024": {
@@ -42,9 +43,15 @@
       "event_type": "[CAPITAL INJECTION EVENT]",
       "submitted_at": "2026-12-05",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261205014004_001": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/Edgar_20261205014004_001.json",
+      "event_type": "[CAPITAL INJECTION EVENT]",
+      "submitted_at": "2026-12-05",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 4,
+  "txid_count": 5,
   "txids": {
     "1b27811586da11069ed9bf1abb49996be566ae3b501bbf2dedb67cebd5a96672": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/1b27811586da11069ed9bf1abb49996be566ae3b501bbf2dedb67cebd5a96672.json",
@@ -64,6 +71,13 @@
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/2adf6894561d395907f97a08cc0945113d9cc9f0e638b2a0ba6dcaea87326541.json",
       "request_transaction_id": "P2sHMiseaxP2ukGrqQAgjOeVt698QDhTiDce4fodLgHYTtXAyt0FUqnkSgDNAdZKnoWfOB+HKgDidRbuUvOYtlxz3QgTXXa8eR780sFehqs2X4bL+5MiqYgK95b7ASps5bJy6Mu6PNWoSTq8AJxfoeusc0l4zLOtYkltRsZg7tsGOhb3nQg8SasXefMpb/4WL6ygg3QniCUjafEfB4mT9yNXx/PK3a/yhbPxhGmC8uX6KEZ6YnJFWL3bOtNgDceDhzS9xKvDadtBZ7xKreGKvXgBcdLU2+TSPf/maauFLVGYKQ2MxMMYJRPmZKyAzW94nSdxP/midvPJRBMG7PKZTQ==",
       "telegram_message_id": "Edgar_20261205003433_4255",
+      "event_type": "[CAPITAL INJECTION EVENT]",
+      "submitted_at": "2026-12-05"
+    },
+    "3c3bc0b87cfb0227e19a872ae5c3981d8c059e7542a1cb51c7acfbfaa38d4c97": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/3c3bc0b87cfb0227e19a872ae5c3981d8c059e7542a1cb51c7acfbfaa38d4c97.json",
+      "request_transaction_id": "WPxEfMV3dOy5HhaP+nlGX8ZUzH9fRpCTchdrvYfCnVg2SzPFEAVM0REgL9veaTvdqTwNGZR0bokH5ty54vdIM50yTTF2LgPR5u29k+TRQaVXuetUobqFK6sYy+tY4YDqc5Ojz0QJFKA5bZHV4kXEwFj+xXAQUl4mCHTIiF9wXED2ifiXDGMgDAT/ISV1hWGUa3AzEG5zeLs7aba+CigAq98hkR/opt21ws+7XcyGR6Pq1byVWsLXW1fYfU9KaLu6BEqj499c0HVSUvKH0gfCC18dwHabKV0jioMuLDYsDiJQNcQWjlB8/jsZKLPCoGqDb9HtQQzlV5QqLRs3BcMluA==",
+      "telegram_message_id": "Edgar_20261205014004_001",
       "event_type": "[CAPITAL INJECTION EVENT]",
       "submitted_at": "2026-12-05"
     },
