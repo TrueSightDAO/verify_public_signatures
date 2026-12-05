@@ -1,11 +1,12 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 5743,
+  "count": 5744,
   "events_ordered": [
+    "2adf6894561d395907f97a08cc0945113d9cc9f0e638b2a0ba6dcaea87326541",
     "ece5d5dbf16e5a821a18b81e8ff1508f328b283ffa8b8eeafb097a69d125a850",
     "e822c20223cce54c0c2769cf9cb3dafb286d88809dcebdae473c3497bd3933ec",
     "cb2e59becc63eda1f180bd1d2ac24677b4f489ef0b4312d0a76a35d96c7dee0e",
@@ -5751,6 +5752,16 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "2adf6894561d395907f97a08cc0945113d9cc9f0e638b2a0ba6dcaea87326541": {
+      "txid_hash": "2adf6894561d395907f97a08cc0945113d9cc9f0e638b2a0ba6dcaea87326541",
+      "event_type": "[CAPITAL INJECTION EVENT]",
+      "submitted_at": "2026-12-05",
+      "contributor_name": "Edgar",
+      "event_type_folder": "capital_injection_event",
+      "telegram_message_id": "Edgar_20261205003433_4255",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/2adf6894561d395907f97a08cc0945113d9cc9f0e638b2a0ba6dcaea87326541.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/Edgar_20261205003433_4255.json"
+    },
     "ece5d5dbf16e5a821a18b81e8ff1508f328b283ffa8b8eeafb097a69d125a850": {
       "txid_hash": "ece5d5dbf16e5a821a18b81e8ff1508f328b283ffa8b8eeafb097a69d125a850",
       "event_type": "[SALES EVENT]",
