@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "event_type": "[PRACTICE EVENT]",
-  "count": 279,
+  "count": 280,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260515054626_078",
@@ -284,7 +284,8 @@
     "Edgar_20261201154937_4141",
     "Edgar_20261202155119_4179",
     "Edgar_20261203160838_4215",
-    "Edgar_20261204160610_4227"
+    "Edgar_20261204160610_4227",
+    "Edgar_20261205190246_023"
   ],
   "events": {
     "Edgar_20260515054626_078": {
@@ -1960,9 +1961,15 @@
       "event_type": "[PRACTICE EVENT]",
       "submitted_at": "2026-12-04",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261205190246_023": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/Edgar_20261205190246_023.json",
+      "event_type": "[PRACTICE EVENT]",
+      "submitted_at": "2026-12-05",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 279,
+  "txid_count": 280,
   "txids": {
     "002a9ce9eb8995bb1a613b11244eb23d47b7c6c3fb7b442cab5fe2a4c54c2e1d": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/002a9ce9eb8995bb1a613b11244eb23d47b7c6c3fb7b442cab5fe2a4c54c2e1d.json",
@@ -3916,6 +3923,13 @@
       "telegram_message_id": "Edgar_20260612152350_106",
       "event_type": "[PRACTICE EVENT]",
       "submitted_at": "2026-06-12"
+    },
+    "ff648e69751de90100ea2db9cc123ec6b954770cf43e45dc008f500265e6e1ea": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/ff648e69751de90100ea2db9cc123ec6b954770cf43e45dc008f500265e6e1ea.json",
+      "request_transaction_id": "CY8Cv+njdXnjG4sxY52uhvV7Q6nDf1XwQxpu+c4HAUH3zelR82HXuYc71Pulb3Wl1LLWHxzO/8S+s9hs+8Yk39/jogWWoPhLFzuOuAGbYoUgaugwni407MZUMOrIfhnVwVAfGZ2GnMaa4JTPFrHVAMYKzKSTHU6p6xDExTpvH6i/GdF0Dv/rNeevUmzUdlcvZUldQabAeou5KQViXFXl+yiswevXXhSoRlMnqeyccxIAmMSJ6EN/lUSjo2zwcloA6rzEU6qu88hLGgdebsclJNZQbmGhY8wLk4fD3JPlXfkuPGc2RDEFfH2s2/LmqkglcbPQqRDL8Dl3sR0iJFJ3VA==",
+      "telegram_message_id": "Edgar_20261205190246_023",
+      "event_type": "[PRACTICE EVENT]",
+      "submitted_at": "2026-12-05"
     }
   }
 }
