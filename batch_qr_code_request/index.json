@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "event_type": "[BATCH QR CODE REQUEST]",
-  "count": 19,
+  "count": 20,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20250901194420_126",
@@ -24,7 +24,8 @@
     "Edgar_20261104120540_2907",
     "Edgar_20261117020153_3719",
     "Edgar_20261207225302_345",
-    "Edgar_20261207225306_347"
+    "Edgar_20261207225306_347",
+    "Edgar_20261208005539_349"
   ],
   "events": {
     "Edgar_20250901194420_126": {
@@ -140,9 +141,15 @@
       "event_type": "[BATCH QR CODE REQUEST]",
       "submitted_at": "2026-12-07",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261208005539_349": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261208005539_349.json",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-08",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 19,
+  "txid_count": 20,
   "txids": {
     "09a184e0ae238c693b884c9333d4de901577795553972764ac34e01faea90c46": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/09a184e0ae238c693b884c9333d4de901577795553972764ac34e01faea90c46.json",
@@ -192,6 +199,13 @@
       "telegram_message_id": "Edgar_20250902012327_144",
       "event_type": "[BATCH QR CODE REQUEST]",
       "submitted_at": "2025-09-02"
+    },
+    "62631c06fb7cfe8cc0f16ff6dd798b511c35e4822f9f77cfb331f1e73cfc5105": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/62631c06fb7cfe8cc0f16ff6dd798b511c35e4822f9f77cfb331f1e73cfc5105.json",
+      "request_transaction_id": "BkTjOilwmdWUGMfVJptN0kt6MI3agUIAjgSM9A7w68unlTeNbMj9YkfETqVE7cw267zpBJeBCZZSBEKho0GmSyK798We+xlz9tjtDZcH9/MklhnfnFMaVogqHCr2fqihdBb9izRG3ee27IfXevZsDCOGvoFUAd+PRQ3qjze1wo6aY99MI1ak3RPYp0OCsUR4NqqYYseIZ7SruCf8cq3tPZ483WTBXjsAosGNSIvxtoDeFCR1HteS4JEJj5iv3gXU/pTrVBDjw32ccCVn3hHmWoJwsZ9iaYAdZDSLTDtPht0h4S68V6U0wTUlIL0dFxYN5yyNa/fAPuNhKFui38Zkqw==",
+      "telegram_message_id": "Edgar_20261208005539_349",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-08"
     },
     "6b19bfefd23422fa6d659cd5ee9c511a99a7f3b1a6ed76209481c0b4e28c6884": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/6b19bfefd23422fa6d659cd5ee9c511a99a7f3b1a6ed76209481c0b4e28c6884.json",
