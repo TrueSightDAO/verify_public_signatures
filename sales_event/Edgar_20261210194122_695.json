@@ -1,0 +1,14 @@
+{
+  "event_type": "[SALES EVENT]",
+  "telegram_message_id": "Edgar_20261210194122_695",
+  "telegram_update_id": "Edgar_20261210194122_696",
+  "submitted_at": "2026-12-10",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB",
+  "signature": "Qm6VlxXq9pISUXywvnvKK0Q6OZ4A9hdancfsVOGkexiZQ06HQS8ogBqyTJcyClJlfFvlz1VpBPU1zDBASQ3s9YOp2VddJWRaBqJu1MexucD7NyuWaBD3O4V8KwQ3xdnZPkvvgoyEYdpObtpv3eZZ4FtdYQ8CnsuGmS4hVLGrb7E2jHlFUkrwFRSC0z2UL9REtPxA9mdRmrAnpUO59sLUESq4Jc5VSPKwp4+ho3MXpW17N/mm0VZ3EctSwyXyVZDEXxUat/exQOY7enpQBkd3/sJfqAOTbAjmLNkrEQkVxGxjxMxRe6szoHCUNHChlIzFsJWGJ6D6aenzljHbWaLAVQ==",
+  "signed_payload": "[SALES EVENT]\n- Item: PLEDGE_20261210_eb23da51\n- Sales price: 5\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Owner email: (none)\n- Stripe Session ID: (none)\n- Shipping Provider: N/A\n- Tracking number: N/A\n- Attached Filename: james_blake_250_cash_donation_20261210.jpg\n- Submission Source: dao_client / james_blake_$5_pledge_cash_sale_20261210\n--------",
+  "signed_text": "[SALES EVENT]\n- Item: PLEDGE_20261210_eb23da51\n- Sales price: 5\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Owner email: (none)\n- Stripe Session ID: (none)\n- Shipping Provider: N/A\n- Tracking number: N/A\n- Attached Filename: james_blake_250_cash_donation_20261210.jpg\n- Submission Source: dao_client / james_blake_$5_pledge_cash_sale_20261210\n--------\n\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB\n\nRequest Transaction ID: Qm6VlxXq9pISUXywvnvKK0Q6OZ4A9hdancfsVOGkexiZQ06HQS8ogBqyTJcyClJlfFvlz1VpBPU1zDBASQ3s9YOp2VddJWRaBqJu1MexucD7NyuWaBD3O4V8KwQ3xdnZPkvvgoyEYdpObtpv3eZZ4FtdYQ8CnsuGmS4hVLGrb7E2jHlFUkrwFRSC0z2UL9REtPxA9mdRmrAnpUO59sLUESq4Jc5VSPKwp4+ho3MXpW17N/mm0VZ3EctSwyXyVZDEXxUat/exQOY7enpQBkd3/sJfqAOTbAjmLNkrEQkVxGxjxMxRe6szoHCUNHChlIzFsJWGJ6D6aenzljHbWaLAVQ==\n\nThis submission was generated using https://dapp.truesight.me/\n\nVerify submission here: https://dapp.truesight.me/verify_request.html",
+  "source_tab": "Telegram Chat Logs",
+  "verifiable": true,
+  "linked_tree_id": ""
+}
