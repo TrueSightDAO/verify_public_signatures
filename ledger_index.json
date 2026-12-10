@@ -4,7 +4,7 @@
   "generated_at": "2026-12-10",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6062,
+  "count": 6063,
   "events_ordered": [
     "ff680368108ff51265233c1f9c5923ecb4b2e67fc21f21bf34d18d820c087554",
     "ff4ddeaaf5c2f6a6e1fd4f3fbc9f9e87f1e4b34fc5272b627b932511859bf33c",
@@ -32,6 +32,7 @@
     "ca0ec4e66413aecd032650d05e591adba1d03e955afca226b8eb2c0272e5ead0",
     "c9f8b2ac1ad580ff2e88f2592b59f16abe1a8a8763e4ed2d09e58410e35b2b90",
     "c5b519c084e642bd3ac4a76850b79094d73986325e9750f337a4210a819cd1d3",
+    "c397c4d953215233f3e103245756d0847312e817b246b48aee6982552f61a9f5",
     "c2db3f6dab755f5789ffd7bbd65aca0af060f12ea4c16468ed6d12ce0e7180c5",
     "c1fc03a78d488371d1f0f95ce7aef5868ef9467f9708ab4ab9f0d53e093216a6",
     "c016cf372b5c4740e8e776788be712d3d821b8b84f33de0826534475dee8f102",
@@ -6329,6 +6330,16 @@
       "telegram_message_id": "Edgar_20261210185448_557",
       "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/sales_event/c5b519c084e642bd3ac4a76850b79094d73986325e9750f337a4210a819cd1d3.json",
       "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/sales_event/Edgar_20261210185448_557.json"
+    },
+    "c397c4d953215233f3e103245756d0847312e817b246b48aee6982552f61a9f5": {
+      "txid_hash": "c397c4d953215233f3e103245756d0847312e817b246b48aee6982552f61a9f5",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-10",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261210201326_699",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/c397c4d953215233f3e103245756d0847312e817b246b48aee6982552f61a9f5.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261210201326_699.json"
     },
     "c2db3f6dab755f5789ffd7bbd65aca0af060f12ea4c16468ed6d12ce0e7180c5": {
       "txid_hash": "c2db3f6dab755f5789ffd7bbd65aca0af060f12ea4c16468ed6d12ce0e7180c5",
