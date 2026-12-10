@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-06-15",
+  "generated_at": "2026-12-10",
   "event_type": "[DONATION MINT EVENT]",
-  "count": 101,
+  "count": 102,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260602215903_406",
@@ -106,7 +106,8 @@
     "Edgar_20260602224316_190",
     "Edgar_20260602224326_192",
     "Edgar_20260615235505_024",
-    "Edgar_20260615235509_026"
+    "Edgar_20260615235509_026",
+    "Edgar_20261210180947_419"
   ],
   "events": {
     "Edgar_20260602215903_406": {
@@ -714,9 +715,15 @@
       "event_type": "[DONATION MINT EVENT]",
       "submitted_at": "2026-06-15",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261210180947_419": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/donation_mint_event/Edgar_20261210180947_419.json",
+      "event_type": "[DONATION MINT EVENT]",
+      "submitted_at": "2026-12-10",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 101,
+  "txid_count": 102,
   "txids": {
     "02f37cd212e53deb681606c490201ce5df363109187ce5c79bdff4ddea372f68": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/donation_mint_event/02f37cd212e53deb681606c490201ce5df363109187ce5c79bdff4ddea372f68.json",
@@ -1123,6 +1130,13 @@
       "telegram_message_id": "Edgar_20260602223714_080",
       "event_type": "[DONATION MINT EVENT]",
       "submitted_at": "2026-06-02"
+    },
+    "918090b8a848a8070f0116a6f542e885514730abc797d0304f520a73a7cd126f": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/donation_mint_event/918090b8a848a8070f0116a6f542e885514730abc797d0304f520a73a7cd126f.json",
+      "request_transaction_id": "cs7h0Mfc7htgi0SRNCdwoFMKmccCTPeU9DLcbzsxNyXUyj3XNds82yfnFeehpLi84TCZXKiWhySFMLZACwY8f06fWCXLP1vJildsiEOFcqCW0mgvbWhaPE47ZcJF/8rZPWaWdPfcKlns6Ncbxqug989RP4aI18V4tlm9V5nZNsOQ8+kepdjC9ESuF8BvwLnluibFSIplnQH7aJyJc8+ca7hKNyvJwHo9K+vVNMGkpHYPy5TU9FhMh2COpQdYfEvOXCrMxLcKTovAHMqY4LfI6TDQB/WK8ldX/yGGg94MtYBPcvLne4wduq2Nn5/JiFiX3Fi4XbhnJHIRkeafy0g+eg==",
+      "telegram_message_id": "Edgar_20261210180947_419",
+      "event_type": "[DONATION MINT EVENT]",
+      "submitted_at": "2026-12-10"
     },
     "9515ce109771763be091ac871e4d2fee91957bb64b2f1e380aece53ab4125afa": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/donation_mint_event/9515ce109771763be091ac871e4d2fee91957bb64b2f1e380aece53ab4125afa.json",
