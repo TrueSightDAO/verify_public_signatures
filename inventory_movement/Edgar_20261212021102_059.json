@@ -1,0 +1,14 @@
+{
+  "event_type": "[INVENTORY MOVEMENT]",
+  "telegram_message_id": "Edgar_20261212021102_059",
+  "telegram_update_id": "Edgar_20261212021102_060",
+  "submitted_at": "2026-12-12",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArMTOvEfgsbXd0hrcsROPv87Q6TWmqSb4+ZT0f9jzY9sxLUt9R0t/2yv1tcbquNlhHJdqMrZOOT7Ffcc1tTpb9TkWAYEUHGO++Lt1ZO7xciMKKR1sPPoAxgP1ro9xqg9l7rB/f1xuMUDQ4RBOK+aMn/8o7q4nYiGggmwJOZ1NwIkvY1Zs3PIVX8Xqc/jNKdMQR2r8Z7bZRb7LjY9Qgv9+fXwb9SVrxWKjT0E5ofBLw2G/6+fasSSPwpNUqaFpZr/WuI52Mc9dqTmYl2AtP09mgZ6DklKf09BiX3BMAKc0poTQqTLFhPGzeH+KlmaVuhHlYsy+/KyiHU8Hz6B7z9nkewIDAQAB",
+  "signature": "in6GQWkvHcq253lBTmOLvugHKnhiHLcRKQ19CC3sdzSEAZVI3vbNIce33oGs0dyYwzDMD/q7+o9d30CKwvr5oXHudl1ORh5gToRlZiM4UUNTPCQ+2OFr66AkPl/ft8CtUm/1NHP6uocX0NrHyWA1vIdg3tSrg8jkc/xDWN0pjHLDXheTtnthSS+2OzvjAo4vDeTc/8Ga4TrUlFGm9tSyKFZxkzK1Ru3wPcv1rHffKYxR+Vms88i2XrkaJblLHH23f9tFog6v/KPtGooXBYUc3y2HAAgSRfP0t0KqkxDBoeYSVRSyVnH6Jb79wz6LJlHmHoFvugF2JOVPTofnVbzJbQ==",
+  "signed_payload": "[INVENTORY MOVEMENT]\n- Manager Name: Kirsten Ritschel\n- Recipient Name: Gary Teh\n- Inventory Item: Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco\n- QR Code: 2024PAULO_20251025\n- Quantity: 1\n- Submission Source: dao_client/report_inventory_movement.py (DeepSeek Local)\n--------",
+  "signed_text": "[INVENTORY MOVEMENT]\n- Manager Name: Kirsten Ritschel\n- Recipient Name: Gary Teh\n- Inventory Item: Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco\n- QR Code: 2024PAULO_20251025\n- Quantity: 1\n- Submission Source: dao_client/report_inventory_movement.py (DeepSeek Local)\n--------\n\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArMTOvEfgsbXd0hrcsROPv87Q6TWmqSb4+ZT0f9jzY9sxLUt9R0t/2yv1tcbquNlhHJdqMrZOOT7Ffcc1tTpb9TkWAYEUHGO++Lt1ZO7xciMKKR1sPPoAxgP1ro9xqg9l7rB/f1xuMUDQ4RBOK+aMn/8o7q4nYiGggmwJOZ1NwIkvY1Zs3PIVX8Xqc/jNKdMQR2r8Z7bZRb7LjY9Qgv9+fXwb9SVrxWKjT0E5ofBLw2G/6+fasSSPwpNUqaFpZr/WuI52Mc9dqTmYl2AtP09mgZ6DklKf09BiX3BMAKc0poTQqTLFhPGzeH+KlmaVuhHlYsy+/KyiHU8Hz6B7z9nkewIDAQAB\n\nRequest Transaction ID: in6GQWkvHcq253lBTmOLvugHKnhiHLcRKQ19CC3sdzSEAZVI3vbNIce33oGs0dyYwzDMD/q7+o9d30CKwvr5oXHudl1ORh5gToRlZiM4UUNTPCQ+2OFr66AkPl/ft8CtUm/1NHP6uocX0NrHyWA1vIdg3tSrg8jkc/xDWN0pjHLDXheTtnthSS+2OzvjAo4vDeTc/8Ga4TrUlFGm9tSyKFZxkzK1Ru3wPcv1rHffKYxR+Vms88i2XrkaJblLHH23f9tFog6v/KPtGooXBYUc3y2HAAgSRfP0t0KqkxDBoeYSVRSyVnH6Jb79wz6LJlHmHoFvugF2JOVPTofnVbzJbQ==\n\nThis submission was generated using https://dapp.truesight.me/create_signature.html\n\nVerify submission here: https://dapp.truesight.me/verify_request.html",
+  "source_tab": "Telegram Chat Logs",
+  "verifiable": true,
+  "linked_tree_id": ""
+}
