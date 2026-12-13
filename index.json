@@ -2,12 +2,12 @@
   "status": "success",
   "schema_version": 1,
   "generated_at": "2026-12-13",
-  "total_count": 7317,
+  "total_count": 7318,
   "test_events_count": 138,
-  "excluded_pii_count": 2006,
+  "excluded_pii_count": 2010,
   "other_signed_count": 11,
-  "total_txid_count": 6111,
-  "txid_mirror_count": 6111,
+  "total_txid_count": 6112,
+  "txid_mirror_count": 6112,
   "txid_dup_groups": 266,
   "txid_extra_files_collapsed": 1195,
   "txid_mirror_collisions": 0,
@@ -53,7 +53,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/index.json"
     },
     "dao_inventory_expense_event": {
-      "count": 308,
+      "count": 309,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/index.json"
     },
     "donation_mint_event": {
