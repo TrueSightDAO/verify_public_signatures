@@ -1,11 +1,14 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6108,
+  "count": 6111,
   "events_ordered": [
+    "b67d31356962b1cec00c512bdafe6e5d877ad567cd04f5f50859b2a4eabde78c",
+    "9492245c6fc6dd3394227384cd2ff35304845e86e02327ad23725adf04662c4e",
+    "40654ddbabdffc02115d7b6ba01828daac7a5f944e09bb4a9bb26aa3e409a08d",
     "f6d6d893eb370dc45227358dc9dfbbe41409a910d35ae1b4c23ce22d2a549bf4",
     "ef912144a424192edf701c73c65bb11d7bc0dcff8dc5207f1cab2f6e385180bc",
     "ed4065d0b2bb75f529b3352b375dbdbc9d16ef5281f307adc13819a4942b3e86",
@@ -6116,6 +6119,36 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "b67d31356962b1cec00c512bdafe6e5d877ad567cd04f5f50859b2a4eabde78c": {
+      "txid_hash": "b67d31356962b1cec00c512bdafe6e5d877ad567cd04f5f50859b2a4eabde78c",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-13",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261213005827_001",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/b67d31356962b1cec00c512bdafe6e5d877ad567cd04f5f50859b2a4eabde78c.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261213005827_001.json"
+    },
+    "9492245c6fc6dd3394227384cd2ff35304845e86e02327ad23725adf04662c4e": {
+      "txid_hash": "9492245c6fc6dd3394227384cd2ff35304845e86e02327ad23725adf04662c4e",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-13",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261213005830_003",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/9492245c6fc6dd3394227384cd2ff35304845e86e02327ad23725adf04662c4e.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261213005830_003.json"
+    },
+    "40654ddbabdffc02115d7b6ba01828daac7a5f944e09bb4a9bb26aa3e409a08d": {
+      "txid_hash": "40654ddbabdffc02115d7b6ba01828daac7a5f944e09bb4a9bb26aa3e409a08d",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-13",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261213005833_005",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/40654ddbabdffc02115d7b6ba01828daac7a5f944e09bb4a9bb26aa3e409a08d.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261213005833_005.json"
+    },
     "f6d6d893eb370dc45227358dc9dfbbe41409a910d35ae1b4c23ce22d2a549bf4": {
       "txid_hash": "f6d6d893eb370dc45227358dc9dfbbe41409a910d35ae1b4c23ce22d2a549bf4",
       "event_type": "[INVENTORY MOVEMENT]",
