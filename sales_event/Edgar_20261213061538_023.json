@@ -1,0 +1,14 @@
+{
+  "event_type": "[SALES EVENT]",
+  "telegram_message_id": "Edgar_20261213061538_023",
+  "telegram_update_id": "Edgar_20261213061538_024",
+  "submitted_at": "2026-12-13",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB",
+  "signature": "j6ZLOE0Mtd1dhl8PL9rEmWsCvmVdAP6mJtZAkZpAMPce6sncpztsfImLE+NZG6TMMLBMX72akG40E01ItxRUsqqWGULSHYHmfDAG4ZiU4kiyi3IcVrB7Zux77sUNHVyqPoPjXiF22OQ9ySc8jehLs5iYOGedOIwr0eB9d1FexQxOHuT7zUUUdmAw4DqBmo7lsMafqb3x6fqLKOauFUA1m0c4FPx0NNBr7y74KFO5ob8LRnoCBaFR3gTAZdPeljHi2cI7J0OhuQd0SETlHP9nzRNG9wUGApesesWYnAjElnYcrkKlIyVwH+Xl7MYhQ7gWgVlyXx/F0HN0hbq9bZJ3ew==",
+  "signed_payload": "[SALES EVENT]\n- Item: 2025_20261025_19\n- Sales price: 10\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Buyer Name: Josh Scott\n- Attached Filename: d4268b5d028344f582cc47569c4de3fa.jpg\n- Submission Source: Sophia Autopilot — cash sale recorded from governor instruction + QR photo\n--------",
+  "signed_text": "[SALES EVENT]\n- Item: 2025_20261025_19\n- Sales price: 10\n- Sold by: Gary Teh\n- Cash proceeds collected by: Gary Teh\n- Buyer Name: Josh Scott\n- Attached Filename: d4268b5d028344f582cc47569c4de3fa.jpg\n- Submission Source: Sophia Autopilot — cash sale recorded from governor instruction + QR photo\n--------\n\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAutpNWeD7oBIPwH2aZeCnc5zOVUlI3I4wgPcpmGpxJPV3zUg7lQmy+IZ0V8iaWSLgCmmBLcR0Oc3j+vEKuLIZKcTzOLYj04gQHnRmKte4PNz5bSFuGq/F0/wJhCu/dAEZOMN6HWczHq1hZtCEBUr/LAQDTuVRMUVrgWhQP4QxEbyZ9mF1ilREcR66jiLZ075E2RXnlqHDxqjmlxi95GhY4iVn4gvbjDp2YFq3kKwLlDkZKtR3Y8AkusY9ZPXlcKhGjVLCneb/SxmjIXdeLO/0FPGuxCdMbTMwwrBiwERtmYCXo3+a9fWIMEF1vksict6NjI5S57K4FE7dqdFPHwmlQwIDAQAB\n\nRequest Transaction ID: j6ZLOE0Mtd1dhl8PL9rEmWsCvmVdAP6mJtZAkZpAMPce6sncpztsfImLE+NZG6TMMLBMX72akG40E01ItxRUsqqWGULSHYHmfDAG4ZiU4kiyi3IcVrB7Zux77sUNHVyqPoPjXiF22OQ9ySc8jehLs5iYOGedOIwr0eB9d1FexQxOHuT7zUUUdmAw4DqBmo7lsMafqb3x6fqLKOauFUA1m0c4FPx0NNBr7y74KFO5ob8LRnoCBaFR3gTAZdPeljHi2cI7J0OhuQd0SETlHP9nzRNG9wUGApesesWYnAjElnYcrkKlIyVwH+Xl7MYhQ7gWgVlyXx/F0HN0hbq9bZJ3ew==\n\nThis submission was generated using https://github.com/TrueSightDAO/truesight_autopilot\n\nVerify submission here: https://dapp.truesight.me/verify_request.html",
+  "source_tab": "Telegram Chat Logs",
+  "verifiable": true,
+  "linked_tree_id": ""
+}
