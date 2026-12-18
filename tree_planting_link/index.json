@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "event_type": "[TREE PLANTING LINK EVENT]",
-  "count": 48,
+  "count": 50,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260820112723_046",
@@ -53,7 +53,9 @@
     "Edgar_20261216223422_069",
     "Edgar_20261216223427_071",
     "Edgar_20261216223431_073",
-    "Edgar_20261217223812_091"
+    "Edgar_20261217223812_091",
+    "Edgar_20261218000407_095",
+    "Edgar_20261218000413_097"
   ],
   "events": {
     "Edgar_20260820112723_046": {
@@ -343,9 +345,21 @@
       "event_type": "[TREE PLANTING LINK EVENT]",
       "submitted_at": "2026-12-17",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261218000407_095": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/Edgar_20261218000407_095.json",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-18",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261218000413_097": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/Edgar_20261218000413_097.json",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-18",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 48,
+  "txid_count": 50,
   "txids": {
     "10dac37a1e3d50e285f317b94867bffbc184803780d11f7df901561659511bf4": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/10dac37a1e3d50e285f317b94867bffbc184803780d11f7df901561659511bf4.json",
@@ -452,6 +466,13 @@
       "event_type": "[TREE PLANTING LINK EVENT]",
       "submitted_at": "2026-09-24"
     },
+    "4068a671485cff380aa52c671132f2f051ffe80c9f5a0249e93f717b9016830a": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/4068a671485cff380aa52c671132f2f051ffe80c9f5a0249e93f717b9016830a.json",
+      "request_transaction_id": "tX/4KLgZ14IjW4uuoyJgnJuYoZZbmD0kLJtYnRklP8v1mA/E5yKy8CFkeRWwBBIIrXeEvkf7sZtddHdeLjd46adWycA8tB89R11RcnNxOBzQw8Tv7vjIKaYY4I68SHJ6TPMLdojwGrsWI+/t6TJV53+P96tcc9SAi70t8Mrt/b1qlMURYzmBpD6DHiqWamJndYuiPnjycUlBZIcGo7STJHp1jnYSc0OaZXlzWaJzGrzRf3DsHYyYDzhdJPWAyv9b6CAW4IXrRt1CsZhjvK9eBMptU3axHrKHD5P5FDQkg2v6+J5nXFlen3EF2DqPr9bEJUZ6DQIdd7whm7wxUrtKog==",
+      "telegram_message_id": "Edgar_20261218000407_095",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-18"
+    },
     "41287588514a6113849163932c2da7cf35b58942ac0c1826a1f55e336b5f40df": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/41287588514a6113849163932c2da7cf35b58942ac0c1826a1f55e336b5f40df.json",
       "request_transaction_id": "icVO/6IbKYsHHqJrpZgYiJZicfZ/5lVDCAxR5iN1QDqdLIIswIXleDbscHuJU3kuaxA0J6k2OMF2a06JsOTgE55VDFlKbapn9HfyXqhoCJnRjgM7umawMdw4N/J2nYIg9rr3pA47FGQDQetNFgrResUEIq8qsF/MpLalATpEHTc8q1ZxOprJVzNwwbQO6kqHYnsNNSibQyWY54W01arrW8CdnXcQeqzGN6IZfqu4X8X0wcXFHILjkBrud/LQw8Targ4EonEeUpHgEwuH70CKWgKTatYIfv7+nzNNIJUUXZjm5PI5kSoM7N9x7a4bDEIMxduREIid3V1fPzqopSKg6g==",
@@ -486,6 +507,13 @@
       "telegram_message_id": "Edgar_20260925213927_043",
       "event_type": "[TREE PLANTING LINK EVENT]",
       "submitted_at": "2026-09-25"
+    },
+    "63330173998b2a53dd937111734032264c2cd2549568f80264eb1e69d318fe61": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/63330173998b2a53dd937111734032264c2cd2549568f80264eb1e69d318fe61.json",
+      "request_transaction_id": "glqxxxcnl8aAc7vxOH+2XmQ1LFIbELWBh/qAnXJlX50FlZW0OyG/RdsrSr7/SGJLRfB7dsjrTHrgNnkyJv1a9MN0malb2Hqj9mgFmW+WHxItLLeF8MWqn59cQc8KozHzGkOqriME8U6TjquVj3UP1ZeKjqoJCy3L/jXeuhUKleudS5C56c/eNkWoTRM18J/qPi0lbecWnVVUXwZPoySiN8NT9l2TywNPKmVdE70luVZ/Vl2UmCLdBji9+qdkbp7WE6T1NjZ19UMvcJoft9Us7RjxyjyF6oyfmEHbDBgJKI/hIO+TkK4vh4yT/BvB1IrV5seIAhRoVHKQJ4oGNb176A==",
+      "telegram_message_id": "Edgar_20261218000413_097",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-18"
     },
     "70b6fcd8e8cce456b151d44e44f6c49834f9ff03cf0dd2719cc7d2535a29fa6a": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/70b6fcd8e8cce456b151d44e44f6c49834f9ff03cf0dd2719cc7d2535a29fa6a.json",
