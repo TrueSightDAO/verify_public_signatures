@@ -4,8 +4,10 @@
   "generated_at": "2026-12-19",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6452,
+  "count": 6454,
   "events_ordered": [
+    "c862031fe702969fe7d43496508a20e73db38a48a84a5bb0dd75d60caf137c72",
+    "b7e61266d5da437b992d27b7265f2242e8e1633b3d22a2cb7339088b581e2411",
     "b7915a3d4ecc44c37e6d6d648683bc3d819115c60d3516e06da10ce96a0bb1b6",
     "b5adab355bc03d768c940e843796358d71c6ea8d759aef98a0e8161265fec4d7",
     "a28e94413ed4162380c1ea06b8042bf0db1476003c00372cf717a0862c483c91",
@@ -6460,6 +6462,26 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "c862031fe702969fe7d43496508a20e73db38a48a84a5bb0dd75d60caf137c72": {
+      "txid_hash": "c862031fe702969fe7d43496508a20e73db38a48a84a5bb0dd75d60caf137c72",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-19",
+      "contributor_name": "Edgar",
+      "event_type_folder": "batch_qr_code_request",
+      "telegram_message_id": "Edgar_20261219215414_001",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/c862031fe702969fe7d43496508a20e73db38a48a84a5bb0dd75d60caf137c72.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261219215414_001.json"
+    },
+    "b7e61266d5da437b992d27b7265f2242e8e1633b3d22a2cb7339088b581e2411": {
+      "txid_hash": "b7e61266d5da437b992d27b7265f2242e8e1633b3d22a2cb7339088b581e2411",
+      "event_type": "[ASSET RECEIPT EVENT]",
+      "submitted_at": "2026-12-19",
+      "contributor_name": "Edgar",
+      "event_type_folder": "asset_receipt_event",
+      "telegram_message_id": "Edgar_20261219215924_003",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/asset_receipt_event/b7e61266d5da437b992d27b7265f2242e8e1633b3d22a2cb7339088b581e2411.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/asset_receipt_event/Edgar_20261219215924_003.json"
+    },
     "b7915a3d4ecc44c37e6d6d648683bc3d819115c60d3516e06da10ce96a0bb1b6": {
       "txid_hash": "b7915a3d4ecc44c37e6d6d648683bc3d819115c60d3516e06da10ce96a0bb1b6",
       "event_type": "[QR CODE UPDATE EVENT]",
