@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "event_type": "[DAO Inventory Expense Event]",
-  "count": 312,
+  "count": 315,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "6596",
@@ -317,7 +317,10 @@
     "Edgar_20261213020819_007",
     "Edgar_20261214001252_003",
     "Edgar_20261214222626_297",
-    "Edgar_20261219155434_575"
+    "Edgar_20261219155434_575",
+    "Edgar_20261220195306_041",
+    "Edgar_20261220195310_043",
+    "Edgar_20261220195314_045"
   ],
   "events": {
     "6596": {
@@ -2191,9 +2194,27 @@
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2026-12-19",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261220195306_041": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/Edgar_20261220195306_041.json",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261220195310_043": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/Edgar_20261220195310_043.json",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261220195314_045": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/Edgar_20261220195314_045.json",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 311,
+  "txid_count": 314,
   "txids": {
     "02fc0d44694f591cf4cb0dd35e6a4a174f9fc89234d5d0e258c63d1d940a74e6": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/02fc0d44694f591cf4cb0dd35e6a4a174f9fc89234d5d0e258c63d1d940a74e6.json",
@@ -2537,6 +2558,13 @@
       "telegram_message_id": "Edgar_20260303162544_052",
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2026-03-03"
+    },
+    "313097a0146a0a9b5e654f3ba48ddd8e76c3f5cb6a8916ce2795fb265d1c0b17": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/313097a0146a0a9b5e654f3ba48ddd8e76c3f5cb6a8916ce2795fb265d1c0b17.json",
+      "request_transaction_id": "Jfyf4pPwOqvPMAmTOHQJnEjhJwJ6WwHGjLSiMbBl5dsgvHXvRKukyJYvOGOyVyEh2IGCdMuJgr5/ghJ6EIVxNX9sN0eMcf5qBjVD0kTH3TOBJvtmTvpesJq7+jZ2UdHp8kELTGry4sxyf1l4UVLz4BnLR/kaFctB/MkzU1KdM7ERhamJvBC4JduxxI/WynBLDk5QSWCUK0TAhlFkjr4NJdmqg4Q5zBcY5MtxUAloWCECeJSSUJXHUY6+eFKLWLVyf9af/L9p2MXT9Y81ms0QBSlvYA1cPMxjvDqNUMgAeWcseAXjxsKqoLsR0ECQMVgrqtduRPBa697uanDEQnh0Ag==",
+      "telegram_message_id": "Edgar_20261220195310_043",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20"
     },
     "31d19dbc4480c9726c2afd299c0adad43743cae7613fed1ccf3e682d7866ddde": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/31d19dbc4480c9726c2afd299c0adad43743cae7613fed1ccf3e682d7866ddde.json",
@@ -3483,6 +3511,13 @@
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2025-09-12"
     },
+    "8d6b2674c5f0d72a5c805c8e4baec9e46c695955022ad60cbdcf5233297a90be": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/8d6b2674c5f0d72a5c805c8e4baec9e46c695955022ad60cbdcf5233297a90be.json",
+      "request_transaction_id": "qdJkMtSnu7t89IMIMSaX3ul/L5hljsv0te5gfabkP0vkwKLtAZmU0bptIz5wF+PS4Al6D0HB8rgQu4XmNOoHaaEjvWGWf+6GctGuwVKsedYa9pEEx56zBQa3K0erMO5WKAZp2wyQfO9PxWeT80JhWtYQLnLYHg7pFhrrJdeJVBcKakk3gYcMZScqq6b3jGXLOQ44FxJnBdZ9sX1QWCc433ME3m5tkOD/W3fT9LGllc63eKT3Qz43ZpPiygJueYL2e2xsr4XBJbnBOw9MjcxHVf2Q7i9YatVzlmmoPRirKQAERZI/Oeb26Nv17e0hom2tWLDIu5nRd/u/B5i3NGZUgA==",
+      "telegram_message_id": "Edgar_20261220195314_045",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20"
+    },
     "8d79ebd1c28c791a0df717c1c0888bdd4d3b2b1c3163d6674ebbe9c2b4869ece": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/8d79ebd1c28c791a0df717c1c0888bdd4d3b2b1c3163d6674ebbe9c2b4869ece.json",
       "request_transaction_id": "iq9JUx2MzSgTf7GNuadGvuBBkZgh9yA8UIdNba0ohmg7X5Fh8UR7JLYgkONW7/IOzJ/qVORW7BWpV1D561gQOZSTrp1lYXxjho9mQj5u89fpQ2ARHNbmK1JkMaaKJy27TdxasnaNqxdzd/zDooWTkI3oJ5UY1fsSnK8KDSQChouTTOE2A78qJ0e/PLaaSG0Wdqa8lPnODSIsG2Ej0VSYxA1nNSr59y9unvYECz6leoNc2D4wWmLXAnRWMSPTSTZmhvKbi8ROn9ZrMtp3nfwoJl6F9tRJBDqAocfVnPlmnoRGk1H6eH3BWMCnj6vzwhSnqhDlhzqG9gF7LOZv8wt4bg==",
@@ -3517,6 +3552,13 @@
       "telegram_message_id": "Edgar_20261207214045_313",
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2026-12-07"
+    },
+    "9034ebd819c4d86b5e5cc38ebc7c7638e02e50937da1aa95dcdcd96e5055e320": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/9034ebd819c4d86b5e5cc38ebc7c7638e02e50937da1aa95dcdcd96e5055e320.json",
+      "request_transaction_id": "OwO8ECdj2b3JfjGGZPiob+D9kNQuBbUW9ECRzcpQTXVDR8FtdQjdAwZioVmkYg0XXXHzvoJTdB4Eo0OF97RDmHY/Alr4rVpFn+nc4ejWBnNz5iG8WVPYSKij3ibzRufR6q9Fc2NoFiOzUa6x7D3R1FR1PjgJYAwIl374GGyzxMzF0ThLph4rlqfuR9wKwiob3SZdTh4x7H2CO8bgGzbK6lVMcghjjmGKFuxEGsLcrJ8M2Rqhp+WM1MeN0mxhOszDRDzW4WBp6Yai6pqXXQEEYO6QNyBli294x+5pMLr4BCs+yMUeQ6X+CSFbWawWtskowjMsP2nfES+0SyEe9IUv7Q==",
+      "telegram_message_id": "Edgar_20261220195306_041",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-20"
     },
     "907b02ff639b18f7b779e69be49c51a599736d21805bfa30d9e2ae34262118c8": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/907b02ff639b18f7b779e69be49c51a599736d21805bfa30d9e2ae34262118c8.json",
