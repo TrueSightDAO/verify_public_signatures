@@ -1,14 +1,14 @@
 {
   "event_type": "[TREE PLANTING EVENT]",
   "telegram_message_id": "Edgar_20261220222300_173",
-  "telegram_update_id": "Edgar_20261220222300_173",
-  "submitted_at": "2026-12-20T22:23:01Z",
-  "contributor_name": "",
-  "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv7W0dHwpLvQ3YaTKkGbYIYi6ff8HaaGLoRYiKmZB4ZbtASp6AoKlqQPs5p1OQuRssPg0huo/UsZ5Ht86uU5mdTLeihA4wdW8qJThcuP9scrFDorg9TtZo8z1FbHA3CN+sBAhGyKzKa4pcxmAFFYcs81hYAYSV1QYh3wpaDW8sGJYSrRGHWWlO4gY0hNLwxODc0jdUSc/xZgvIyPrr1zLHqyquhRCkHuNNiZ6odFPu0RU+4rsWOrfdikOCn/n6LH3dKhHp/Z4AdjFx4G+2vQsfO+nJO0Q8UhMzUUDzrWooQwIxw6RN/IIzIXcNKc71o7V15EBotxCw3VClkEksReH3QIDAQAB\n-----END PUBLIC KEY-----",
+  "telegram_update_id": "Edgar_20261220222300_174",
+  "submitted_at": "2026-12-20",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv7W0dHwpLvQ3YaTKkGbYIYi6ff8HaaGLoRYiKmZB4ZbtASp6AoKlqQPs5p1OQuRssPg0huo/UsZ5Ht86uU5mdTLeihA4wdW8qJThcuP9scrFDorg9TtZo8z1FbHA3CN+sBAhGyKzKa4pcxmAFFYcs81hYAYSV1QYh3wpaDW8sGJYSrRGHWWlO4gY0hNLwxODc0jdUSc/xZgvIyPrr1zLHqyquhRCkHuNNiZ6odFPu0RU+4rsWOrfdikOCn/n6LH3dKhHp/Z4AdjFx4G+2vQsfO+nJO0Q8UhMzUUDzrWooQwIxw6RN/IIzIXcNKc71o7V15EBotxCw3VClkEksReH3QIDAQAB",
   "signature": "NJxl2JoHDpI5U05LplQBqMN0EYVPbJs1umqqVjUFTMuCqNsMadb6EIkJM7ifnBUmSBrGUyC9de0Xm+AXTb49nAKHrDFzt7B71FWDZCQgOiZmmes/Q+WQp8ws2c85aLfrN/U2WzIGXUbkywwPqHdYePUfBLDnhD0vwfJqHkF9UQs94K1oWmkCnehmETZDJ3FZKCRXjxIVr/7I/S+WyqE+AZPVOSQEd5v3fUIrLifpyjGV9WML+1rFQbTEYXGPpUocfiQfR73XsCuKsuaM1pYONt5x/5SqPP6jRjKcWnnCSt5flf0mu7OLw1xvdM3k2wuXykaWJy7XfbUsYIWHW2qRkQ==",
   "signed_payload": "[TREE PLANTING EVENT]\n- Latitude: -3.5229196\n- Longitude: -51.5749697\n- Species: Cacao - Forestero\n- Planting Time: 2026-12-20T22:22:57.578Z\n- Photo URL: https://github.com/TrueSightDAO/sunmint/tree/main/images/20261220192257_MIIBIjANBgkqhkiG9w0B.jpg\n- Submission Source: https://cfr.truesight.me/\n--------",
   "signed_text": "[TREE PLANTING EVENT]\r\n- Latitude: -3.5229196\r\n- Longitude: -51.5749697\r\n- Species: Cacao - Forestero\r\n- Planting Time: 2026-12-20T22:22:57.578Z\r\n- Photo URL: https://github.com/TrueSightDAO/sunmint/tree/main/images/20261220192257_MIIBIjANBgkqhkiG9w0B.jpg\r\n- Submission Source: https://cfr.truesight.me/\r\n--------\r\n\r\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv7W0dHwpLvQ3YaTKkGbYIYi6ff8HaaGLoRYiKmZB4ZbtASp6AoKlqQPs5p1OQuRssPg0huo/UsZ5Ht86uU5mdTLeihA4wdW8qJThcuP9scrFDorg9TtZo8z1FbHA3CN+sBAhGyKzKa4pcxmAFFYcs81hYAYSV1QYh3wpaDW8sGJYSrRGHWWlO4gY0hNLwxODc0jdUSc/xZgvIyPrr1zLHqyquhRCkHuNNiZ6odFPu0RU+4rsWOrfdikOCn/n6LH3dKhHp/Z4AdjFx4G+2vQsfO+nJO0Q8UhMzUUDzrWooQwIxw6RN/IIzIXcNKc71o7V15EBotxCw3VClkEksReH3QIDAQAB\r\n\r\nRequest Transaction ID: NJxl2JoHDpI5U05LplQBqMN0EYVPbJs1umqqVjUFTMuCqNsMadb6EIkJM7ifnBUmSBrGUyC9de0Xm+AXTb49nAKHrDFzt7B71FWDZCQgOiZmmes/Q+WQp8ws2c85aLfrN/U2WzIGXUbkywwPqHdYePUfBLDnhD0vwfJqHkF9UQs94K1oWmkCnehmETZDJ3FZKCRXjxIVr/7I/S+WyqE+AZPVOSQEd5v3fUIrLifpyjGV9WML+1rFQbTEYXGPpUocfiQfR73XsCuKsuaM1pYONt5x/5SqPP6jRjKcWnnCSt5flf0mu7OLw1xvdM3k2wuXykaWJy7XfbUsYIWHW2qRkQ==\r\n\r\nThis submission was generated using https://cfr.truesight.me/\r\n\r\nVerify submission here: https://dapp.truesight.me/verify_request.html",
-  "source_tab": "Telegram Chat Logs",
+  "source_tab": "SunMint Tree Planting",
   "verifiable": true,
   "linked_tree_id": ""
 }
