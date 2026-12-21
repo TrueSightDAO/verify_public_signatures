@@ -4,8 +4,9 @@
   "generated_at": "2026-12-21",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6640,
+  "count": 6641,
   "events_ordered": [
+    "6103110bf9159ade5895555b3e09dcfdecdce0b87d4dcb805db75d7933e13306",
     "01c6c6cef99a7ddb85cb589eaa875791c800efccb03400b8c5dfc175978a4bea",
     "ff385924a9068fde5c605cca1bcde75946fc5c9b59168cc52877682df925a006",
     "fee6b7822a832e77515ab10cecab93f1c755df44bd09646c4a3c372ac0c82efa",
@@ -6648,6 +6649,16 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "6103110bf9159ade5895555b3e09dcfdecdce0b87d4dcb805db75d7933e13306": {
+      "txid_hash": "6103110bf9159ade5895555b3e09dcfdecdce0b87d4dcb805db75d7933e13306",
+      "event_type": "[INVENTORY MOVEMENT]",
+      "submitted_at": "2026-12-21",
+      "contributor_name": "Edgar",
+      "event_type_folder": "inventory_movement",
+      "telegram_message_id": "Edgar_20261221031648_003",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/6103110bf9159ade5895555b3e09dcfdecdce0b87d4dcb805db75d7933e13306.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/inventory_movement/Edgar_20261221031648_003.json"
+    },
     "01c6c6cef99a7ddb85cb589eaa875791c800efccb03400b8c5dfc175978a4bea": {
       "txid_hash": "01c6c6cef99a7ddb85cb589eaa875791c800efccb03400b8c5dfc175978a4bea",
       "event_type": "[QR CODE UPDATE EVENT]",
