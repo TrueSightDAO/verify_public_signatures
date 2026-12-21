@@ -3,7 +3,7 @@
   "schema_version": 1,
   "generated_at": "2026-12-21",
   "event_type": "[DAO Inventory Expense Event]",
-  "count": 316,
+  "count": 317,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "6596",
@@ -321,7 +321,8 @@
     "Edgar_20261220195306_041",
     "Edgar_20261220195310_043",
     "Edgar_20261220195314_045",
-    "Edgar_20261221040910_003"
+    "Edgar_20261221040910_003",
+    "Edgar_20261221045441_001"
   ],
   "events": {
     "6596": {
@@ -2219,9 +2220,15 @@
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2026-12-21",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261221045441_001": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/Edgar_20261221045441_001.json",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-21",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 315,
+  "txid_count": 316,
   "txids": {
     "02fc0d44694f591cf4cb0dd35e6a4a174f9fc89234d5d0e258c63d1d940a74e6": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/02fc0d44694f591cf4cb0dd35e6a4a174f9fc89234d5d0e258c63d1d940a74e6.json",
@@ -2229,6 +2236,13 @@
       "telegram_message_id": "Edgar_20260330052818_156",
       "event_type": "[DAO Inventory Expense Event]",
       "submitted_at": "2026-03-30"
+    },
+    "0390ac942d08e3a135241841d3cb21dba5acb2cdce52634410e56384de8a884e": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/0390ac942d08e3a135241841d3cb21dba5acb2cdce52634410e56384de8a884e.json",
+      "request_transaction_id": "a9ddxDKCGCOVFUTFguDKrl43ezMKvMHDDSbJehiDlRE4J94bhs+zaofgBWIRq76FaM9qoWu4jmKBVA0CWSueB3I2emyo5zNv3nZkWYaV9SkjvHmgY6h6CxTDz0c3vp5KP8aQWurOYvP1qis2u/3AEUQmt4woxEp7JdNLzKUd+zijiHowBElQTFDWerqjAAXb6gpplyqI8D7zyWkFT2QVNRbhsgwvgGQqP5Qoo5aXcFIeKv8jz9wz31J4RvCT8QQbIvp8jM0UejzlA++VIO0oi4BXQrDS+3H8O7qtUpgdE4jZIMeDz23KnQsffJgBZAUmR3bfHN2UmBI7WVIcznaUtg==",
+      "telegram_message_id": "Edgar_20261221045441_001",
+      "event_type": "[DAO Inventory Expense Event]",
+      "submitted_at": "2026-12-21"
     },
     "04c0c0de4f0840d2ec76a361ae46708279052c7c495c2898e4aa6ae44e260f51": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/dao_inventory_expense_event/04c0c0de4f0840d2ec76a361ae46708279052c7c495c2898e4aa6ae44e260f51.json",
