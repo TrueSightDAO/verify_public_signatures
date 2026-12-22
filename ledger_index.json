@@ -4,12 +4,16 @@
   "generated_at": "2026-12-22",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6663,
+  "count": 6667,
   "events_ordered": [
     "fe500c713f5bf24c3d3ff720a54f715822ce4d5a6830b96a8e8d8914532846dc",
+    "f770da2e8632bafdf4b3f73fa15a3b6b15d0ed321857d0c4dc3a9c0a9d4c887d",
     "e7d408d915d5c6291c9e669d35400d9861d143bdfc2d826ba1943f4ae06df647",
+    "bc49095a30e82ed11a5e42c8748a91a6616bda36baa510f54de95540b9d822ff",
     "aca5489528ee7b7af43b8f12d78a868d2d6b080319f2c8e8d52ff32a5ea9a5e9",
+    "69641a2c858fedc0a81a18ab7afdf279d59a1bf11364a6e1d5e9e01539a02096",
     "5dcac4ebfed113d8550ea749c5797e9dd9e6a39091738ba2eff62dd8f8f67bd6",
+    "50363ff6db308a9be379365822aa899b8b9644c173e3d00ddcf07ba6da8be3fe",
     "0fc00d4ff3ce54e039c2b0b08d989d7af8d358180d1d9666fc45c4cbda2a9e6e",
     "f4f6b510ae2bcf582c0b8f4ae10aae6eec51d661dd91904e6dc45412ff6887ea",
     "e06c4cb2c994eb8df634fad5c93807a3d8a7a4245f781508adea812e4e56dc25",
@@ -6681,6 +6685,16 @@
       "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/fe500c713f5bf24c3d3ff720a54f715822ce4d5a6830b96a8e8d8914532846dc.json",
       "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/Edgar_20261222183005_002.json"
     },
+    "f770da2e8632bafdf4b3f73fa15a3b6b15d0ed321857d0c4dc3a9c0a9d4c887d": {
+      "txid_hash": "f770da2e8632bafdf4b3f73fa15a3b6b15d0ed321857d0c4dc3a9c0a9d4c887d",
+      "event_type": "[QR CODE UPDATE EVENT]",
+      "submitted_at": "2026-12-22",
+      "contributor_name": "Edgar",
+      "event_type_folder": "qr_code_update_event",
+      "telegram_message_id": "Edgar_20261222203829_006",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/f770da2e8632bafdf4b3f73fa15a3b6b15d0ed321857d0c4dc3a9c0a9d4c887d.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/Edgar_20261222203829_006.json"
+    },
     "e7d408d915d5c6291c9e669d35400d9861d143bdfc2d826ba1943f4ae06df647": {
       "txid_hash": "e7d408d915d5c6291c9e669d35400d9861d143bdfc2d826ba1943f4ae06df647",
       "event_type": "[TREE PLANTING LINK EVENT]",
@@ -6690,6 +6704,16 @@
       "telegram_message_id": "Edgar_20261222173648_002",
       "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/e7d408d915d5c6291c9e669d35400d9861d143bdfc2d826ba1943f4ae06df647.json",
       "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/Edgar_20261222173648_002.json"
+    },
+    "bc49095a30e82ed11a5e42c8748a91a6616bda36baa510f54de95540b9d822ff": {
+      "txid_hash": "bc49095a30e82ed11a5e42c8748a91a6616bda36baa510f54de95540b9d822ff",
+      "event_type": "[QR CODE UPDATE EVENT]",
+      "submitted_at": "2026-12-22",
+      "contributor_name": "Edgar",
+      "event_type_folder": "qr_code_update_event",
+      "telegram_message_id": "Edgar_20261222203810_004",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/bc49095a30e82ed11a5e42c8748a91a6616bda36baa510f54de95540b9d822ff.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/Edgar_20261222203810_004.json"
     },
     "aca5489528ee7b7af43b8f12d78a868d2d6b080319f2c8e8d52ff32a5ea9a5e9": {
       "txid_hash": "aca5489528ee7b7af43b8f12d78a868d2d6b080319f2c8e8d52ff32a5ea9a5e9",
@@ -6701,6 +6725,16 @@
       "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/aca5489528ee7b7af43b8f12d78a868d2d6b080319f2c8e8d52ff32a5ea9a5e9.json",
       "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/qr_code_update_event/Edgar_20261222183029_004.json"
     },
+    "69641a2c858fedc0a81a18ab7afdf279d59a1bf11364a6e1d5e9e01539a02096": {
+      "txid_hash": "69641a2c858fedc0a81a18ab7afdf279d59a1bf11364a6e1d5e9e01539a02096",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-22",
+      "contributor_name": "Edgar",
+      "event_type_folder": "tree_planting_link",
+      "telegram_message_id": "Edgar_20261222203850_008",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/69641a2c858fedc0a81a18ab7afdf279d59a1bf11364a6e1d5e9e01539a02096.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/Edgar_20261222203850_008.json"
+    },
     "5dcac4ebfed113d8550ea749c5797e9dd9e6a39091738ba2eff62dd8f8f67bd6": {
       "txid_hash": "5dcac4ebfed113d8550ea749c5797e9dd9e6a39091738ba2eff62dd8f8f67bd6",
       "event_type": "[PRACTICE EVENT]",
@@ -6710,6 +6744,16 @@
       "telegram_message_id": "Edgar_20261222164904_001",
       "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/5dcac4ebfed113d8550ea749c5797e9dd9e6a39091738ba2eff62dd8f8f67bd6.json",
       "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/Edgar_20261222164904_001.json"
+    },
+    "50363ff6db308a9be379365822aa899b8b9644c173e3d00ddcf07ba6da8be3fe": {
+      "txid_hash": "50363ff6db308a9be379365822aa899b8b9644c173e3d00ddcf07ba6da8be3fe",
+      "event_type": "[TREE PLANTING LINK EVENT]",
+      "submitted_at": "2026-12-22",
+      "contributor_name": "Edgar",
+      "event_type_folder": "tree_planting_link",
+      "telegram_message_id": "Edgar_20261222203856_010",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/50363ff6db308a9be379365822aa899b8b9644c173e3d00ddcf07ba6da8be3fe.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/Edgar_20261222203856_010.json"
     },
     "0fc00d4ff3ce54e039c2b0b08d989d7af8d358180d1d9666fc45c4cbda2a9e6e": {
       "txid_hash": "0fc00d4ff3ce54e039c2b0b08d989d7af8d358180d1d9666fc45c4cbda2a9e6e",
