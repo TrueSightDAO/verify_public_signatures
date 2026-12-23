@@ -1,9 +1,9 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-23",
   "event_type": "[CURRENCY DEFINITION EVENT]",
-  "count": 25,
+  "count": 28,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "Edgar_20260913010858_537",
@@ -30,7 +30,10 @@
     "Edgar_20261202164055_4181",
     "Edgar_20261202165129_4187",
     "Edgar_20261202165436_4193",
-    "Edgar_20261202181323_4199"
+    "Edgar_20261202181323_4199",
+    "Edgar_20261223202855_009",
+    "Edgar_20261223202857_011",
+    "Edgar_20261223202859_013"
   ],
   "events": {
     "Edgar_20260913010858_537": {
@@ -182,10 +185,35 @@
       "event_type": "[CURRENCY DEFINITION EVENT]",
       "submitted_at": "2026-12-02",
       "contributor_name": "Edgar"
+    },
+    "Edgar_20261223202855_009": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/Edgar_20261223202855_009.json",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261223202857_011": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/Edgar_20261223202857_011.json",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20261223202859_013": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/Edgar_20261223202859_013.json",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23",
+      "contributor_name": "Edgar"
     }
   },
-  "txid_count": 25,
+  "txid_count": 28,
   "txids": {
+    "272e83c6275084eca17ea2fff1a0cec2d5cc435d724849d136367fb692dd4055": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/272e83c6275084eca17ea2fff1a0cec2d5cc435d724849d136367fb692dd4055.json",
+      "request_transaction_id": "k7FeNwO9xvDT/vUcwq4ryUcTSKHVxqRPwrBkYl/wRyA5ZXtmKmzjMdtjsMmUbFl4V2Yjplh6mBk4Ke5Yrzs09S8xDMblyEn1MLgcw9EJ5dUSbgE548PnSAUgDDAbU1OL2/AquHmjyMs4tP8GpDubh8bTi66HfPSPTJWge33P8F7txJalDi0smZpUwrM0YPW75mDITd9wa1Z2PAjIb3JFcT6XEEiN0c7zjJcAG2W9tOVpeWuG3F6YgG/TY7CUBTFi0R69hWFihAEr1JFYVHQj0J2B+6PiJBITSxq7m5oETfqMkPisnAkm/80lEAgTlelJlyi+EIY0n90E0BOt7zeE+g==",
+      "telegram_message_id": "Edgar_20261223202855_009",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23"
+    },
     "2a877a0fa3db3dee147313559fc09160b9ae6bc52051aa8af0e2f9947d32816f": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/2a877a0fa3db3dee147313559fc09160b9ae6bc52051aa8af0e2f9947d32816f.json",
       "request_transaction_id": "JBRl6m7U5EitUlVcGLbQ9pFegJvuL/yChD2dB2RKCluQGueRfgmLKQhN/zx4mSRghfzfk+2ujw/UvMYj4zcwAIzy0QeN7rUDXnpen031zaVrGvbs5NRqKpz4a5tfTOocBQaBK+rBdSWdftte9dJ3TzTFQcTyLG/5+gCQJLLEdLhEinn0uROBPqWBQ0m5yKFdjzaab+P81Mvd+66qwyOlbIl+BvO/OMLkXWPwhj8oaphUJaFDIIj3BLuCK2O0zumCSLFBUrTqHcp7XG55Vkxqy4m29m8vqNDP0ow6uyTJ6FZ9FGeW99GJHX6bVf6/4w77mgvSAkIIkcVUGJOYXAeoeg==",
@@ -305,12 +333,26 @@
       "event_type": "[CURRENCY DEFINITION EVENT]",
       "submitted_at": "2026-10-12"
     },
+    "cc9bd4dd96e55bc845d530074dfa7ba4b414fe27d3d5286a83a5749b180b566c": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/cc9bd4dd96e55bc845d530074dfa7ba4b414fe27d3d5286a83a5749b180b566c.json",
+      "request_transaction_id": "he0oNDTEKxte1ojVtdEQCygVTZDjGx7o8TxBTDrnEidmVbDNVLe37r8evzcX2jGZjjisVLspwDzW408ObJ8sKUasDokiZCQ3kvutPX9nZjYJgYTfONsMyF0lD5EfOkHBuzf5gI7hR442ZXKGyHWN9hCNPLwyCkRUHz2aHhLeHp6QLKiaKvpDgWST9Kn7QiaNZG2XcrFETNM/qvyBFVJ+jRLe1kAe77mLAd7VSEW+7NswP2ypWYhefSWEBunuVQeQGl5J0U3KDCCGqM1luZzhB1LFcL9DCYZTnO1JRV0OMmC0sJp5Mf6Dub35DbBh3w3J1pmsBtqozP+POxod4R5+ng==",
+      "telegram_message_id": "Edgar_20261223202859_013",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23"
+    },
     "cf17dd74edd9b5eafc9177ef09b879287103ee5b2449817bc6b575a35eff6d88": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/cf17dd74edd9b5eafc9177ef09b879287103ee5b2449817bc6b575a35eff6d88.json",
       "request_transaction_id": "bMNk0rhseNMNrtff1qpwzDcN+rx8H2CC4gTL7HxBw0cwWMbd7j6ZzXxCGHsyc8b+YsLEg5vaY5T5YAOvamK8DA1m/H0DJZ5be4+lYtprcy+HWhcRivWAyhfUKlB1NrVnCA8F6LP2jB63ZollB3cKI6fNmDrEF/0Q/SfNRuwkbHPFKlLGwN/wnSJIa6i9s8GtDu3FkqD6GA3aFO3cem1qvy4VqaVJ2hTMJMkNkPisHIBeU3Tn7Ne6UbAsBB8tSBMcej1eQmTLbMOX5p9ggGGwp1bfUVJ7N7h5ShbkYqmRcS3T2i0HqARoPF9hS8NZ7z9kYXPpf4/Gdlg8/pc1+OpwAQ==",
       "telegram_message_id": "Edgar_20260913181535_015",
       "event_type": "[CURRENCY DEFINITION EVENT]",
       "submitted_at": "2026-09-13"
+    },
+    "d01e05dd0c8d9d564a3ef3486017b661cd3f3a85cb8bbafe903eb1b477939bdf": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/d01e05dd0c8d9d564a3ef3486017b661cd3f3a85cb8bbafe903eb1b477939bdf.json",
+      "request_transaction_id": "YifZR6NcOwHMz0P6mDZjZzKWNSq40hDb3W3nVd5H7UsniM2wtYwtSY3mqjahu1dETqhLBLGHXbal9Uzy2gy99WrrD+oOi41fYC2LCAFlmiaJQV/SqTiS7BB2oKp6LN7RPyH83I9TcbfCR41DBMWctGioRkVT+lmWpQfVd6V8/l9gZLWAawchfWGd216cbBqqVXfFKkZQj4tdevu04pTTrHHlPkhbxahCIPwFKfu/wngj7ae1Kxx8ycrdUrdFb2RUxdt01k+viHrUPhDQR2t+aE40NMdNnx6BGOsWN1f3KkAAfhSELiDgorZBDot/UlyzsVdtJaKSF6Z8jDQRoxyDPA==",
+      "telegram_message_id": "Edgar_20261223202857_011",
+      "event_type": "[CURRENCY DEFINITION EVENT]",
+      "submitted_at": "2026-12-23"
     },
     "d41ae4181fcd5d44918f1335173e8e53fdbe641ee5f99625ebb88221b9985060": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/currency_definition_event/d41ae4181fcd5d44918f1335173e8e53fdbe641ee5f99625ebb88221b9985060.json",
