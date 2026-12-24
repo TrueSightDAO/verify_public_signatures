@@ -4,8 +4,10 @@
   "generated_at": "2026-12-24",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6683,
+  "count": 6685,
   "events_ordered": [
+    "b81d06e99f376a77d9d37fbb951c8dc86a45973580d618c0faa69bdc4eac0efe",
+    "a3e9270edf74cd09f51fc80c089f521ad134033cc1fc1aefc3a10d36d9e88f96",
     "3b2a4319ef3b8c9eb012019cbf5947a561497f080c186176152a6871e2cb6c4f",
     "fa07470cab3e53ee7196e119397b216c7a6afff652cdda6712b8709c1c51390c",
     "d552a3baf58fd2f5b61d9f65447e683572cddd2d8c4a602d10ae8a1a20cd929f",
@@ -6691,6 +6693,26 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "b81d06e99f376a77d9d37fbb951c8dc86a45973580d618c0faa69bdc4eac0efe": {
+      "txid_hash": "b81d06e99f376a77d9d37fbb951c8dc86a45973580d618c0faa69bdc4eac0efe",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-24",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261224010927_001",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/b81d06e99f376a77d9d37fbb951c8dc86a45973580d618c0faa69bdc4eac0efe.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261224010927_001.json"
+    },
+    "a3e9270edf74cd09f51fc80c089f521ad134033cc1fc1aefc3a10d36d9e88f96": {
+      "txid_hash": "a3e9270edf74cd09f51fc80c089f521ad134033cc1fc1aefc3a10d36d9e88f96",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-24",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261224011018_003",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/a3e9270edf74cd09f51fc80c089f521ad134033cc1fc1aefc3a10d36d9e88f96.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261224011018_003.json"
+    },
     "3b2a4319ef3b8c9eb012019cbf5947a561497f080c186176152a6871e2cb6c4f": {
       "txid_hash": "3b2a4319ef3b8c9eb012019cbf5947a561497f080c186176152a6871e2cb6c4f",
       "event_type": "[DAO Inventory Expense Event]",
