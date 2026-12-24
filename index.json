@@ -2,12 +2,12 @@
   "status": "success",
   "schema_version": 1,
   "generated_at": "2026-12-24",
-  "total_count": 7965,
+  "total_count": 7967,
   "test_events_count": 138,
   "excluded_pii_count": 2885,
   "other_signed_count": 11,
-  "total_txid_count": 6683,
-  "txid_mirror_count": 6683,
+  "total_txid_count": 6685,
+  "txid_mirror_count": 6685,
   "txid_dup_groups": 301,
   "txid_extra_files_collapsed": 1271,
   "txid_mirror_collisions": 0,
@@ -25,7 +25,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/capital_injection_event/index.json"
     },
     "contribution_event": {
-      "count": 2873,
+      "count": 2875,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/index.json"
     },
     "contribution_review_event": {
