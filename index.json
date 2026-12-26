@@ -2,12 +2,12 @@
   "status": "success",
   "schema_version": 1,
   "generated_at": "2026-12-26",
-  "total_count": 8005,
+  "total_count": 8006,
   "test_events_count": 152,
   "excluded_pii_count": 2908,
   "other_signed_count": 11,
-  "total_txid_count": 6723,
-  "txid_mirror_count": 6723,
+  "total_txid_count": 6724,
+  "txid_mirror_count": 6724,
   "txid_dup_groups": 301,
   "txid_extra_files_collapsed": 1271,
   "txid_mirror_collisions": 0,
@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/pentest_authorization_test_event/index.json"
     },
     "practice_event": {
-      "count": 305,
+      "count": 306,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/practice_event/index.json"
     },
     "proposal_creation": {
