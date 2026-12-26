@@ -2,12 +2,12 @@
   "status": "success",
   "schema_version": 1,
   "generated_at": "2026-12-26",
-  "total_count": 8003,
+  "total_count": 8004,
   "test_events_count": 152,
   "excluded_pii_count": 2908,
   "other_signed_count": 11,
-  "total_txid_count": 6721,
-  "txid_mirror_count": 6721,
+  "total_txid_count": 6722,
+  "txid_mirror_count": 6722,
   "txid_dup_groups": 301,
   "txid_extra_files_collapsed": 1271,
   "txid_mirror_collisions": 0,
@@ -165,7 +165,7 @@
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting/index.json"
     },
     "tree_planting_link": {
-      "count": 74,
+      "count": 75,
       "index_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting_link/index.json"
     },
     "tree_planting_reject": {
