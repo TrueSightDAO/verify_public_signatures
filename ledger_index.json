@@ -1,11 +1,13 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6730,
+  "count": 6732,
   "events_ordered": [
+    "d83648e95538018ce5ff504e63961eced2b6e813f68506a3e796240b8a6d3ec7",
+    "8e9e58e28db501e9d1a0a0ce34fb86adc89f26f1ae45394669043aeb65bebb21",
     "fa734df4c90c0bea5c571396202adabc184efc5b4aec5710761e62dd91789893",
     "f64d4aabacd26c999461120075f4e1e16bcb8daf02848237877bbf45d4049ca4",
     "f42273cba4b74c009f30ba0c523fd2bab16df4e8d25c30a99dfdd4cd05fff2fb",
@@ -6738,6 +6740,26 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "d83648e95538018ce5ff504e63961eced2b6e813f68506a3e796240b8a6d3ec7": {
+      "txid_hash": "d83648e95538018ce5ff504e63961eced2b6e813f68506a3e796240b8a6d3ec7",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-27",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261227010432_003",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/d83648e95538018ce5ff504e63961eced2b6e813f68506a3e796240b8a6d3ec7.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261227010432_003.json"
+    },
+    "8e9e58e28db501e9d1a0a0ce34fb86adc89f26f1ae45394669043aeb65bebb21": {
+      "txid_hash": "8e9e58e28db501e9d1a0a0ce34fb86adc89f26f1ae45394669043aeb65bebb21",
+      "event_type": "[CONTRIBUTION EVENT]",
+      "submitted_at": "2026-12-27",
+      "contributor_name": "Edgar",
+      "event_type_folder": "contribution_event",
+      "telegram_message_id": "Edgar_20261227010424_002",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/8e9e58e28db501e9d1a0a0ce34fb86adc89f26f1ae45394669043aeb65bebb21.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/contribution_event/Edgar_20261227010424_002.json"
+    },
     "fa734df4c90c0bea5c571396202adabc184efc5b4aec5710761e62dd91789893": {
       "txid_hash": "fa734df4c90c0bea5c571396202adabc184efc5b4aec5710761e62dd91789893",
       "event_type": "[CONTRIBUTION EVENT]",
