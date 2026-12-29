@@ -1,11 +1,15 @@
 {
   "status": "success",
   "schema_version": 1,
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "ordered_by": "submitted_at",
   "order": "desc",
-  "count": 6744,
+  "count": 6748,
   "events_ordered": [
+    "e7e15bb6088c0231070d3cfaa5f71ba23d0a0623f53bfbbd93b1c73ab86459ab",
+    "d74d1fd838f13d46fabafe1067215b5907355d7aff1723df2d686432d6945425",
+    "93bdee62b35d039982bc3df58f9555dcc2fe45853ba0ccf1a67937bb56a26df4",
+    "3b24a07757bc236153f4b31086d1307ceedbcee8aa77ec98f93a20116905c739",
     "fec71fe5f381b5ed337a0d233f88df84cb3a16ff40a5c0cf8e3c77ba68caf2c8",
     "f4f4f33a7131a95ea5f8e303ed34ed5737db6e03452d4f98c47321c9db4e9a85",
     "9501709cd27cb9a1edee7df6d22e7b8ebbbf28770a36492418f1d61d34d56d2e",
@@ -6752,6 +6756,46 @@
     "22fec3b9cd8439a5c8190d1535e1569a8eb1dfb8e93d25ab3b7bf4996f0abceb"
   ],
   "events": {
+    "e7e15bb6088c0231070d3cfaa5f71ba23d0a0623f53bfbbd93b1c73ab86459ab": {
+      "txid_hash": "e7e15bb6088c0231070d3cfaa5f71ba23d0a0623f53bfbbd93b1c73ab86459ab",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-29",
+      "contributor_name": "Edgar",
+      "event_type_folder": "batch_qr_code_request",
+      "telegram_message_id": "Edgar_20261229071903_004",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/e7e15bb6088c0231070d3cfaa5f71ba23d0a0623f53bfbbd93b1c73ab86459ab.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261229071903_004.json"
+    },
+    "d74d1fd838f13d46fabafe1067215b5907355d7aff1723df2d686432d6945425": {
+      "txid_hash": "d74d1fd838f13d46fabafe1067215b5907355d7aff1723df2d686432d6945425",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-29",
+      "contributor_name": "Edgar",
+      "event_type_folder": "batch_qr_code_request",
+      "telegram_message_id": "Edgar_20261229071614_002",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/d74d1fd838f13d46fabafe1067215b5907355d7aff1723df2d686432d6945425.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261229071614_002.json"
+    },
+    "93bdee62b35d039982bc3df58f9555dcc2fe45853ba0ccf1a67937bb56a26df4": {
+      "txid_hash": "93bdee62b35d039982bc3df58f9555dcc2fe45853ba0ccf1a67937bb56a26df4",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-29",
+      "contributor_name": "Edgar",
+      "event_type_folder": "batch_qr_code_request",
+      "telegram_message_id": "Edgar_20261229072207_008",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/93bdee62b35d039982bc3df58f9555dcc2fe45853ba0ccf1a67937bb56a26df4.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261229072207_008.json"
+    },
+    "3b24a07757bc236153f4b31086d1307ceedbcee8aa77ec98f93a20116905c739": {
+      "txid_hash": "3b24a07757bc236153f4b31086d1307ceedbcee8aa77ec98f93a20116905c739",
+      "event_type": "[BATCH QR CODE REQUEST]",
+      "submitted_at": "2026-12-29",
+      "contributor_name": "Edgar",
+      "event_type_folder": "batch_qr_code_request",
+      "telegram_message_id": "Edgar_20261229072204_006",
+      "canonical_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/3b24a07757bc236153f4b31086d1307ceedbcee8aa77ec98f93a20116905c739.json",
+      "message_id_url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/batch_qr_code_request/Edgar_20261229072204_006.json"
+    },
     "fec71fe5f381b5ed337a0d233f88df84cb3a16ff40a5c0cf8e3c77ba68caf2c8": {
       "txid_hash": "fec71fe5f381b5ed337a0d233f88df84cb3a16ff40a5c0cf8e3c77ba68caf2c8",
       "event_type": "[CONTRIBUTION EVENT]",
