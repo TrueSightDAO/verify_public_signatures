@@ -1,14 +1,14 @@
 {
   "event_type": "[TREE PLANTING EVENT]",
   "telegram_message_id": "Edgar_20261230155440_004",
-  "telegram_update_id": "Edgar_20261230155440_004",
-  "submitted_at": "2026-12-30T15:54:43Z",
-  "contributor_name": "",
-  "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApViLF/8pI+Pjl1UPmTZ7ZQqVRyzdZHBxLMjdkbOof3UCxTZ49BPvanOo4dhfXR68fRW1CtFN1hh0yeEgWPTMmcmWy4rlf3SpZsS5xgzq319aBVW+60fKWITOaB5R7OHhDOMiNF05bsP73wpU9WQDIVg2VQaK8C+JNFPWyCs35s3cHlLUjblfNQpcxNe+N6/bj0OF4SbuOhpoiDeB2gSJ3Y60kJj2EaZfhUq1YuYvWRrftbwraNencUbAGw80gsnzG6XCXu6JCEFYke7UYptAfEOiEV9S6FnbbCw+lxBRcbSAl1J3evf/xVMUDGRHTaNLEW+AVi9INjQ3AGVjYEPANwIDAQAB\n-----END PUBLIC KEY-----",
+  "telegram_update_id": "Edgar_20261230155440_003",
+  "submitted_at": "2026-12-30",
+  "contributor_name": "Edgar",
+  "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApViLF/8pI+Pjl1UPmTZ7ZQqVRyzdZHBxLMjdkbOof3UCxTZ49BPvanOo4dhfXR68fRW1CtFN1hh0yeEgWPTMmcmWy4rlf3SpZsS5xgzq319aBVW+60fKWITOaB5R7OHhDOMiNF05bsP73wpU9WQDIVg2VQaK8C+JNFPWyCs35s3cHlLUjblfNQpcxNe+N6/bj0OF4SbuOhpoiDeB2gSJ3Y60kJj2EaZfhUq1YuYvWRrftbwraNencUbAGw80gsnzG6XCXu6JCEFYke7UYptAfEOiEV9S6FnbbCw+lxBRcbSAl1J3evf/xVMUDGRHTaNLEW+AVi9INjQ3AGVjYEPANwIDAQAB",
   "signature": "KTyWGV/y6MowUBTBeS/+/FohU3Ux8EhuC9++kOp2EIFkA46vQKUuG3VkYc3rgikbNzDFQAwej6cIdc4cRmjwOk/tjNLEsoNHeayv4tznNyVgK7OVyc1MExDLwlcZRH++3US/s14D5NJArqQNH+jc6p8ou2pM9Wt+pdG1DtFUGXou1Qg1G+1754uU5smGEQGU5xnn4CgGRdcv2hH8NnV0QMD5GwSf3YTIBSNPHOmDY8+sz4E/3Vj+CMUVV4OB1tqb+kHUFxbN0Esf3UQnBIqdjn+kKRTOAHYp54QQVpGmgokWu6JWqnBOGkeEdKEP1PTsoJO+9PKd/FDBny4ePoXaUg==",
   "signed_payload": "[TREE PLANTING EVENT]\n- Latitude: \n- Longitude: \n- Species: Cacao - Criolla\n- Planting Time: 2026-12-30T13:04:38.116Z\n- Photo URL: https://github.com/TrueSightDAO/sunmint/tree/main/images/20261230100438_MIIBIjANBgkqhkiG9w0B.jpg\n- Submission Source: https://cfr.truesight.me/\n--------",
   "signed_text": "[TREE PLANTING EVENT]\r\n- Latitude: \r\n- Longitude: \r\n- Species: Cacao - Criolla\r\n- Planting Time: 2026-12-30T13:04:38.116Z\r\n- Photo URL: https://github.com/TrueSightDAO/sunmint/tree/main/images/20261230100438_MIIBIjANBgkqhkiG9w0B.jpg\r\n- Submission Source: https://cfr.truesight.me/\r\n--------\r\n\r\nMy Digital Signature: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApViLF/8pI+Pjl1UPmTZ7ZQqVRyzdZHBxLMjdkbOof3UCxTZ49BPvanOo4dhfXR68fRW1CtFN1hh0yeEgWPTMmcmWy4rlf3SpZsS5xgzq319aBVW+60fKWITOaB5R7OHhDOMiNF05bsP73wpU9WQDIVg2VQaK8C+JNFPWyCs35s3cHlLUjblfNQpcxNe+N6/bj0OF4SbuOhpoiDeB2gSJ3Y60kJj2EaZfhUq1YuYvWRrftbwraNencUbAGw80gsnzG6XCXu6JCEFYke7UYptAfEOiEV9S6FnbbCw+lxBRcbSAl1J3evf/xVMUDGRHTaNLEW+AVi9INjQ3AGVjYEPANwIDAQAB\r\n\r\nRequest Transaction ID: KTyWGV/y6MowUBTBeS/+/FohU3Ux8EhuC9++kOp2EIFkA46vQKUuG3VkYc3rgikbNzDFQAwej6cIdc4cRmjwOk/tjNLEsoNHeayv4tznNyVgK7OVyc1MExDLwlcZRH++3US/s14D5NJArqQNH+jc6p8ou2pM9Wt+pdG1DtFUGXou1Qg1G+1754uU5smGEQGU5xnn4CgGRdcv2hH8NnV0QMD5GwSf3YTIBSNPHOmDY8+sz4E/3Vj+CMUVV4OB1tqb+kHUFxbN0Esf3UQnBIqdjn+kKRTOAHYp54QQVpGmgokWu6JWqnBOGkeEdKEP1PTsoJO+9PKd/FDBny4ePoXaUg==\r\n\r\nThis submission was generated using https://cfr.truesight.me/\r\n\r\nVerify submission here: https://dapp.truesight.me/verify_request.html",
-  "source_tab": "Telegram Chat Logs",
+  "source_tab": "SunMint Tree Planting",
   "verifiable": true,
   "linked_tree_id": ""
 }
