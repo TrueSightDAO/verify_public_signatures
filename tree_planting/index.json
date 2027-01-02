@@ -3,7 +3,7 @@
   "schema_version": 1,
   "generated_at": "2027-01-02",
   "event_type": "[TREE PLANTING EVENT]",
-  "count": 2280,
+  "count": 2282,
   "ordered_by": "submitted_at",
   "events_ordered": [
     "171",
@@ -2285,7 +2285,9 @@
     "Edgar_20270102025639_642",
     "Edgar_20270102025645_644",
     "Edgar_20270102025650_646",
-    "Edgar_20270102025656_648"
+    "Edgar_20270102025656_648",
+    "Edgar_20270102030210_650",
+    "Edgar_20270102030215_652"
   ],
   "events": {
     "171": {
@@ -15964,6 +15966,18 @@
     },
     "Edgar_20270102025656_648": {
       "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting/Edgar_20270102025656_648.json",
+      "event_type": "[TREE PLANTING EVENT]",
+      "submitted_at": "2027-01-02",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20270102030210_650": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting/Edgar_20270102030210_650.json",
+      "event_type": "[TREE PLANTING EVENT]",
+      "submitted_at": "2027-01-02",
+      "contributor_name": "Edgar"
+    },
+    "Edgar_20270102030215_652": {
+      "url": "https://raw.githubusercontent.com/TrueSightDAO/verify_public_signatures/main/tree_planting/Edgar_20270102030215_652.json",
       "event_type": "[TREE PLANTING EVENT]",
       "submitted_at": "2027-01-02",
       "contributor_name": "Edgar"
